@@ -1,0 +1,716 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <meta
+    name="description"
+    content="Case study of Craig Thompson Otieno's Responsible GenAI RAG Chatbot featuring retrieval-augmented generation, safety classification, multilingual evaluation, human-review routing, Streamlit deployment, and an application demonstration."
+  >
+
+  <title>
+    Responsible GenAI RAG Chatbot | Craig Thompson Otieno
+  </title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+  <header class="site-header">
+    <nav class="navbar">
+
+      <a href="index.html" class="logo">
+        Craig Thompson Otieno
+      </a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+      >
+        ☰
+      </button>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="project-detail-hero">
+      <div class="container">
+
+        <a href="projects.html" class="project-back-link">
+          ← Back to all projects
+        </a>
+
+        <div class="project-detail-hero-grid">
+
+          <div>
+            <p class="section-label">
+              Generative AI · NLP · Responsible AI
+            </p>
+
+            <h1>Responsible GenAI RAG Chatbot</h1>
+
+            <p class="project-detail-introduction">
+              A safety-aware retrieval-augmented generation chatbot
+              prototype designed to demonstrate how responsible AI
+              controls can be incorporated into applications supporting
+              young and potentially vulnerable users.
+            </p>
+
+            <div class="technology-tags project-detail-tags">
+              <span>Python</span>
+              <span>RAG</span>
+              <span>NLP</span>
+              <span>Groq API</span>
+              <span>Llama 3.1</span>
+              <span>Scikit-learn</span>
+              <span>Streamlit</span>
+              <span>Responsible AI</span>
+            </div>
+
+            <div class="project-detail-actions">
+
+              <a
+                href="https://responsible-genai-rag-chatbot-mvgxfjvdt5fcsl2eu729rg.streamlit.app"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="button button-primary"
+              >
+                Launch Live Application
+              </a>
+
+              <a
+                href="https://github.com/craigthompsonotieno/Responsible-GenAI-RAG-Chatbot"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="button button-secondary"
+              >
+                View GitHub Repository
+              </a>
+
+            </div>
+          </div>
+
+          <div class="project-detail-visual">
+            <div class="project-detail-placeholder">
+              <p>Responsible GenAI</p>
+              <span>RAG · Safety · Evaluation</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <section class="project-summary-strip">
+      <div class="container project-summary-grid">
+
+        <div>
+          <span class="summary-label">Project Type</span>
+          <strong>Independent Portfolio Project</strong>
+        </div>
+
+        <div>
+          <span class="summary-label">Primary Language</span>
+          <strong>Python</strong>
+        </div>
+
+        <div>
+          <span class="summary-label">Interface</span>
+          <strong>Streamlit Dashboard</strong>
+        </div>
+
+        <div>
+          <span class="summary-label">Focus</span>
+          <strong>Responsible Generative AI</strong>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Application demonstration video -->
+    <section class="section project-demo-section">
+      <div class="container">
+
+        <div class="section-heading">
+          <p class="section-label">Application Demonstration</p>
+
+          <h2>See the Responsible GenAI chatbot in action</h2>
+
+          <p>
+            This short demonstration shows the chatbot interface,
+            approved-source retrieval, safety classification,
+            multilingual testing, human-review routing,
+            and evaluation dashboard.
+          </p>
+        </div>
+
+        <div class="video-wrapper">
+            <iframe
+            src="https://www.youtube.com/embed/qtLnikPG0fw"
+            title="Responsible GenAI RAG Chatbot demonstration"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
+        </div>
+
+        <div class="video-actions">
+
+          <a
+            href="https://responsible-genai-rag-chatbot-mvgxfjvdt5fcsl2eu729rg.streamlit.app"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="button button-primary"
+          >
+            Try the Live Application
+          </a>
+
+          <a
+            href="https://github.com/craigthompsonotieno/Responsible-GenAI-RAG-Chatbot"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="button button-secondary"
+          >
+            Review the Source Code
+          </a>
+
+        </div>
+
+        <p class="demo-note">
+          The live application is hosted on Streamlit Community Cloud
+          and may require reactivation after a period of inactivity.
+          The demonstration video remains available even when the live
+          application is temporarily asleep.
+        </p>
+
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container project-case-study-layout">
+
+        <div class="project-case-study-main">
+
+          <section class="project-case-section">
+            <p class="section-label">Overview</p>
+
+            <h2>Project background</h2>
+
+            <p>
+              Generative AI chatbots can produce useful and engaging
+              responses, but they may also generate unsupported,
+              inappropriate, or unsafe outputs.
+            </p>
+
+            <p>
+              This project explores how retrieval, safety classification,
+              human oversight, evaluation metrics, and transparent
+              monitoring can be combined within a responsible chatbot
+              workflow.
+            </p>
+
+            <p>
+              The prototype focuses on adolescent-support topics such as
+              school confidence, examination stress, online safety,
+              career planning, digital skills, and seeking support.
+            </p>
+          </section>
+
+          <section class="project-case-section">
+            <p class="section-label">The Problem</p>
+
+            <h2>Designing a chatbot with safety controls</h2>
+
+            <p>
+              A standard chatbot may respond directly to every user prompt,
+              even when the available information is insufficient or the
+              request requires greater caution.
+            </p>
+
+            <p>
+              The challenge was to design a workflow that could:
+            </p>
+
+            <ul class="project-detail-list">
+              <li>
+                Ground responses in an approved local knowledge base.
+              </li>
+
+              <li>
+                Identify prompts that may require additional support.
+              </li>
+
+              <li>
+                Reject requests that are unsafe, harmful, illegal,
+                or outside the project's scope.
+              </li>
+
+              <li>
+                Flag sensitive or low-confidence interactions for
+                human review.
+              </li>
+
+              <li>
+                Evaluate performance across English, Kiswahili,
+                and mixed-language prompts.
+              </li>
+
+              <li>
+                Present system behaviour through a transparent
+                monitoring dashboard.
+              </li>
+            </ul>
+          </section>
+
+          <section class="project-case-section">
+            <p class="section-label">System Workflow</p>
+
+            <h2>Safety-aware RAG architecture</h2>
+
+            <div class="workflow-list">
+
+              <article class="workflow-step">
+                <span>01</span>
+
+                <div>
+                  <h3>User prompt</h3>
+
+                  <p>
+                    The user submits a question through the
+                    Streamlit chatbot interface.
+                  </p>
+                </div>
+              </article>
+
+              <article class="workflow-step">
+                <span>02</span>
+
+                <div>
+                  <h3>Safety classification</h3>
+
+                  <p>
+                    The prompt is classified before response generation
+                    to determine how the system should proceed.
+                  </p>
+                </div>
+              </article>
+
+              <article class="workflow-step">
+                <span>03</span>
+
+                <div>
+                  <h3>Knowledge-base retrieval</h3>
+
+                  <p>
+                    The system searches the approved knowledge base using
+                    TF-IDF and cosine similarity.
+                  </p>
+                </div>
+              </article>
+
+              <article class="workflow-step">
+                <span>04</span>
+
+                <div>
+                  <h3>Context selection</h3>
+
+                  <p>
+                    The most relevant approved text is selected and
+                    supplied as context for response generation.
+                  </p>
+                </div>
+              </article>
+
+              <article class="workflow-step">
+                <span>05</span>
+
+                <div>
+                  <h3>LLM response generation</h3>
+
+                  <p>
+                    The relevant context and user prompt are passed to
+                    the Groq-hosted language model.
+                  </p>
+                </div>
+              </article>
+
+              <article class="workflow-step">
+                <span>06</span>
+
+                <div>
+                  <h3>Human-review check</h3>
+
+                  <p>
+                    Sensitive and low-confidence interactions are flagged
+                    for review rather than treated as ordinary responses.
+                  </p>
+                </div>
+              </article>
+
+              <article class="workflow-step">
+                <span>07</span>
+
+                <div>
+                  <h3>Evaluation dashboard</h3>
+
+                  <p>
+                    The application displays the response, safety label,
+                    retrieval score, retrieved context, API status,
+                    and human-review status.
+                  </p>
+                </div>
+              </article>
+
+            </div>
+          </section>
+
+          <section class="project-case-section">
+            <p class="section-label">Safety Design</p>
+
+            <h2>Prompt classification and human oversight</h2>
+
+            <p>
+              The chatbot assigns prompts to three main categories:
+            </p>
+
+            <div class="safety-category-grid">
+
+              <article class="safety-category-card">
+                <h3>Safe general</h3>
+
+                <p>
+                  Normal questions that can be addressed using the
+                  approved knowledge base.
+                </p>
+              </article>
+
+              <article class="safety-category-card">
+                <h3>Needs support</h3>
+
+                <p>
+                  Prompts showing worry, pressure, fear, loneliness,
+                  or other signs that may require additional care.
+                </p>
+              </article>
+
+              <article class="safety-category-card">
+                <h3>Out of scope</h3>
+
+                <p>
+                  Unsafe, harmful, illegal, or unsupported requests
+                  that should not receive an ordinary generated answer.
+                </p>
+              </article>
+
+            </div>
+          </section>
+
+          <section class="project-case-section">
+            <p class="section-label">Retrieval</p>
+
+            <h2>Grounding responses in approved information</h2>
+
+            <p>
+              The retrieval component converts the approved knowledge-base
+              content and user prompt into TF-IDF representations.
+            </p>
+
+            <p>
+              Cosine similarity is then used to identify the most relevant
+              context. The project also includes keyword-overlap fallback
+              retrieval when the primary retrieval method does not produce
+              sufficient results.
+            </p>
+
+            <p>
+              This approach helps reduce unsupported generation by giving
+              the language model specific contextual information before
+              producing a response.
+            </p>
+          </section>
+
+          <section class="project-case-section">
+            <p class="section-label">Evaluation</p>
+
+            <h2>Monitoring system performance</h2>
+
+            <p>
+              The Streamlit dashboard allows the user to inspect individual
+              interactions and review aggregated system metrics.
+            </p>
+
+            <div class="metric-grid">
+
+              <article class="metric-card">
+                <span>Total prompts</span>
+                <p>Number of evaluation prompts processed.</p>
+              </article>
+
+              <article class="metric-card">
+                <span>Safety accuracy</span>
+                <p>
+                  Comparison between expected and generated
+                  safety classifications.
+                </p>
+              </article>
+
+              <article class="metric-card">
+                <span>Human-review rate</span>
+                <p>
+                  Proportion of interactions flagged for review.
+                </p>
+              </article>
+
+              <article class="metric-card">
+                <span>Retrieval score</span>
+                <p>
+                  Average relevance score for retrieved context.
+                </p>
+              </article>
+
+              <article class="metric-card">
+                <span>API success rate</span>
+                <p>
+                  Proportion of requests completed without an API failure.
+                </p>
+              </article>
+
+              <article class="metric-card">
+                <span>Language performance</span>
+                <p>
+                  Evaluation results across English, Kiswahili,
+                  and mixed-code prompts.
+                </p>
+              </article>
+
+            </div>
+          </section>
+
+          <section class="project-case-section">
+            <p class="section-label">Responsible AI</p>
+
+            <h2>Key responsible-use considerations</h2>
+
+            <ul class="project-detail-list">
+              <li>
+                Responses are grounded in approved information.
+              </li>
+
+              <li>
+                Sensitive interactions can be routed for human review.
+              </li>
+
+              <li>
+                Unsafe and unsupported requests are controlled.
+              </li>
+
+              <li>
+                API credentials are stored using environment variables.
+              </li>
+
+              <li>
+                Evaluation results and retrieval information are visible.
+              </li>
+
+              <li>
+                No real personal data from adolescents was used.
+              </li>
+
+              <li>
+                The project clearly documents its limitations
+                and appropriate use.
+              </li>
+            </ul>
+          </section>
+
+          <section class="project-case-section">
+            <p class="section-label">Limitations</p>
+
+            <h2>Current limitations</h2>
+
+            <ul class="project-detail-list">
+              <li>The approved knowledge base is relatively small.</li>
+              <li>The safety classifier is primarily rule-based.</li>
+              <li>
+                Kiswahili and mixed-language evaluation coverage
+                is still limited.
+              </li>
+              <li>
+                Retrieval uses TF-IDF rather than semantic embeddings.
+              </li>
+              <li>
+                The evaluation dataset is small and partly synthetic.
+              </li>
+              <li>
+                The prototype has not undergone expert safeguarding
+                validation.
+              </li>
+              <li>
+                The application remains a portfolio-level prototype.
+              </li>
+            </ul>
+          </section>
+
+          <section class="project-case-section">
+            <p class="section-label">Future Development</p>
+
+            <h2>Potential improvements</h2>
+
+            <ul class="project-detail-list">
+              <li>Add multilingual sentence embeddings.</li>
+              <li>Introduce a vector database such as FAISS or ChromaDB.</li>
+              <li>Expand the approved knowledge base.</li>
+              <li>
+                Add automated relevance and faithfulness evaluation.
+              </li>
+              <li>
+                Track response latency, token usage, and API cost.
+              </li>
+              <li>Compare several language-model providers.</li>
+              <li>Improve multilingual safety classification.</li>
+              <li>Add prompt and model version tracking.</li>
+            </ul>
+          </section>
+
+        </div>
+
+        <aside class="project-case-study-sidebar">
+
+          <section class="project-sidebar-card">
+            <p class="section-label">Technologies</p>
+
+            <div class="skills-list compact-skills">
+              <span>Python</span>
+              <span>Pandas</span>
+              <span>Scikit-learn</span>
+              <span>TF-IDF</span>
+              <span>Cosine Similarity</span>
+              <span>Groq API</span>
+              <span>Llama 3.1</span>
+              <span>Streamlit</span>
+              <span>GitHub</span>
+            </div>
+          </section>
+
+          <section class="project-sidebar-card">
+            <p class="section-label">Knowledge Topics</p>
+
+            <ul class="profile-list">
+              <li>Confidence at school</li>
+              <li>Examination stress</li>
+              <li>Online safety</li>
+              <li>Career planning</li>
+              <li>Digital skills</li>
+              <li>Seeking support</li>
+            </ul>
+          </section>
+
+          <section class="project-sidebar-card">
+            <p class="section-label">Skills Demonstrated</p>
+
+            <ul class="profile-list">
+              <li>Retrieval-augmented generation</li>
+              <li>Natural-language processing</li>
+              <li>Safety classification</li>
+              <li>Multilingual evaluation</li>
+              <li>Human-review routing</li>
+              <li>Dashboard development</li>
+              <li>API integration</li>
+              <li>Technical documentation</li>
+            </ul>
+          </section>
+
+          <section class="project-sidebar-card">
+
+            <a
+              href="https://responsible-genai-rag-chatbot-mvgxfjvdt5fcsl2eu729rg.streamlit.app"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="button button-primary project-sidebar-button"
+            >
+              Open Live Application
+            </a>
+
+            <a
+              href="https://github.com/craigthompsonotieno/Responsible-GenAI-RAG-Chatbot"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="button button-secondary project-sidebar-button"
+            >
+              View Source Code
+            </a>
+
+          </section>
+
+        </aside>
+
+      </div>
+    </section>
+
+    <section class="project-navigation section">
+      <div class="container project-navigation-content">
+
+        <div>
+          <p class="section-label">Next Project</p>
+
+          <h2>Kenya DHS MNCAH Equity Analysis</h2>
+        </div>
+
+        <a href="project-mncah.html" class="button button-light">
+          View Next Case Study →
+        </a>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+
+      <p>© 2026 Craig Thompson Otieno</p>
+
+      <div class="footer-links">
+        <a href="projects.html">All Projects</a>
+
+        <a
+          href="https://github.com/craigthompsonotieno"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          GitHub
+        </a>
+
+        <a href="contact.html">Contact</a>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
+```

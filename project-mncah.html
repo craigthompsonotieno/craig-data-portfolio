@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <meta
+    name="description"
+    content="Case study of Craig Thompson Otieno's Kenya DHS MNCAH Equity Analysis using complex survey methods, county-level estimates, geospatial analysis, and Power BI dashboards."
+  >
+
+  <title>
+    Kenya DHS MNCAH Equity Analysis | Craig Thompson Otieno
+  </title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+  <header class="site-header">
+    <nav class="navbar">
+
+      <a href="index.html" class="logo">
+        Craig Thompson Otieno
+      </a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+      >
+        ☰
+      </button>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="project-detail-hero">
+      <div class="container">
+
+        <a href="projects.html" class="project-back-link">
+          ← Back to all projects
+        </a>
+
+        <div class="project-detail-hero-grid">
+
+          <div>
+            <p class="section-label">
+              Public Health · Survey Statistics · GIS
+            </p>
+
+            <h1>Kenya DHS MNCAH Equity Analysis</h1>
+
+            <p class="project-detail-introduction">
+              A county-level analysis of maternal, newborn, child,
+              adolescent, household, and environmental health indicators
+              using Kenya DHS microdata, complex survey estimation,
+              geospatial mapping, and interactive Power BI dashboards.
+            </p>
+
+            <div class="technology-tags project-detail-tags">
+              <span>R</span>
+              <span>Kenya DHS</span>
+              <span>Survey Analysis</span>
+              <span>Power BI</span>
+              <span>GIS</span>
+              <span>ggplot2</span>
+              <span>sf</span>
+              <span>Excel</span>
+            </div>
+
+            <div class="project-detail-actions">
+
+              <a
+                href="https://github.com/craigthompsonotieno/MNCAH_Kenya_DHS"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="button button-primary"
+              >
+                View GitHub Repository
+              </a>
+
+              <a
+                href="#dashboard-gallery"
+                class="button button-secondary"
+              >
+                View Dashboard Gallery
+              </a>
+
+            </div>
+          </div>
+
+          <div class="project-detail-visual">
+            <img
+              src="images/projects/kenya-dhs-mncah-overview.png"
+              alt="Overview dashboard for the Kenya DHS MNCAH equity analysis"
+              class="project-hero-image"
+            >
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <section class="project-summary-strip">
+      <div class="container project-summary-grid">
+
+        <div>
+          <span class="summary-label">Coverage</span>
+          <strong>47 Counties</strong>
+        </div>
+
+        <div>
+          <span class="summary-label">Data Source</span>
+          <strong>Kenya DHS 2014</strong>
+        </div>
+
+        <div>
+          <span class="summary-label">Primary Tools</span>
+          <strong>R and Power BI</strong>
+        </div>
+
+        <div>
+          <span class="summary-label">Focus</span>
+          <strong>MNCAH Equity</strong>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container project-case-study-layout">
+
+        <div class="project-case-study-main">
+
+          <section class="project-case-section">
+            <p class="section-label">Overview</p>
+
+            <h2>Project background</h2>
+
+            <p>
+              National averages can conceal major geographic differences
+              in access to health services and household resources.
+            </p>
+
+            <p>
+              This project used Kenya DHS 2014 microdata to produce
+              county-level indicators across maternal, newborn, child,
+              adolescent, household, and environmental health themes.
+            </p>
+
+            <p>
+              The workflow combined complex survey estimation,
+              confidence intervals, geospatial analysis, and dashboard
+              development to create a practical evidence product
+              for comparing all 47 counties.
+            </p>
+          </section>
+
+          <section class="project-case-section">
+            <p class="section-label">The Problem</p>
+
+            <h2>Making county-level health inequalities visible</h2>
+
+            <p>
+              Health outcomes and access to services vary considerably
+              across counties, but raw survey data is difficult to interpret
+              without appropriate weighting, variance estimation,
+              and clear visual presentation.
+            </p>
+
+            <p>
+              The project addressed four main questions:
+            </p>
+
+            <ul class="project-detail-list">
+              <li>
+                Which counties perform best and worst on key MNCAH indicators?
+              </li>
+
+              <li>
+                Where are the largest geographic gaps in service coverage?
+              </li>
+
+              <li>
+                Which indicators show the widest uncertainty?
+              </li>
+
+              <li>
+                How can complex survey estimates be communicated
+                clearly to programme and policy audiences?
+              </li>
+            </ul>
+          </section>
+
+          <section class="project-case-section">
+            <p class="section-label">Data</p>
+
+            <h2>Kenya DHS 2014 microdata</h2>
+
+            <p>
+              The analysis used Kenya Demographic and Health Survey
+              microdata and associated county identifiers.
+            </p>
+
+            <p>
+              The data required careful handling because DHS surveys
+              use a complex sampling design involving weights,
+              clustering, and stratification.
+            </p>
+
+            <div class="metric-grid">
+
+              <article class="metric-card">
+                <span>Geographic level</span>
+                <p>County-level estimates for all 47 counties.</p>
+              </article>
+
+              <article class="metric-card">
+                <span>Survey design</span>
+                <p>
+                  Weighted estimation accounting for clustering
+                  and stratification.
+                </p>
+              </article>
+
+              <article class="metric-card">
+                <span>Uncertainty</span>
+                <p>
+                  Confidence intervals calculated for county estimates.
+                </p>
+              </article>
+
+              <article class="metric-card">
+                <span>Outputs</span>
+                <p>
+                  Maps, rankings, tables, and dashboard-ready datasets.
+                </p>
+              </article>
+
+            </div>
+          </section>
+
+          <section class="project-case-section">
+            <p class="section-label">Workflow</p>
+
+            <h2>From microdata to decision-ready dashboards</h2>
+
+            <div class="workflow-list">
+
+              <article class="workflow-step">
+                <span>01</span>
+
+                <div>
+                  <h3>Data preparation</h3>
+
+                  <p>
+                    Imported DHS files, selected relevant variables,
+                    recoded categories, and constructed analysis indicators.
+                  </p>
+                </div>
+              </article>
+
+              <article class="workflow-step">
+                <span>02</span>
+
+                <div>
+                  <h3>Survey design setup</h3>
+
+                  <p>
+                    Defined weights, clusters, and strata using
+                    survey-analysis packages in R.
+                  </p>
+                </div>
+              </article>
+
+              <article class="workflow-step">
+                <span>03</span>
+
+                <div>
+                  <h3>Weighted estimation</h3>
+
+                  <p>
+                    Produced county-level proportions and means
+                    using the complex survey design.
+                  </p>
+                </div>
+              </article>
+
+              <article class="workflow-step">
+                <span>04</span>
+
+                <div>
+                  <h3>Confidence intervals</h3>
+
+                  <p>
+                    Calculated uncertainty intervals to support
+                    responsible interpretation of county differences.
+                  </p>
+                </div>
+              </article>
+
+              <article class="workflow-step">
+                <span>05</span>
+
+                <div>
+                  <h3>Geospatial integration</h3>
+
+                  <p>
+                    Joined county estimates to Kenya boundary data
+                    and generated thematic maps.
+                  </p>
+                </div>
+              </article>
+
+              <article class="workflow-step">
+                <span>06</span>
+
+                <div>
+                  <h3>Dashboard preparation</h3>
+
+                  <p>
+                    Exported structured outputs for Power BI,
+                    including indicators, confidence intervals,
+                    county names, and thematic categories.
+                  </p>
+                </div>
+              </article>
+
+              <article class="workflow-step">
+                <span>07</span>
+
+                <div>
+                  <h3>Interactive reporting</h3>
+
+                  <p>
+                    Built dashboards for county comparison,
+                    thematic analysis, maps, rankings, and equity gaps.
+                  </p>
+                </div>
+              </article>
+
+            </div>
+          </section>
+
+          <section class="project-case-section">
+            <p class="section-label">Indicators</p>
+
+            <h2>Health and household domains covered</h2>
+
+            <div class="indicator-domain-grid">
+
+              <article class="indicator-domain-card">
+                <h3>Maternal health</h3>
+
+                <ul>
+                  <li>ANC 4+ visits</li>
+                  <li>Skilled birth attendance</li>
+                  <li>Facility delivery</li>
+                  <li>Postnatal care</li>
+                </ul>
+              </article>
+
+              <article class="indicator-domain-card">
+                <h3>Child health</h3>
+
+                <ul>
+                  <li>Full immunization</li>
+                  <li>Stunting</li>
+                  <li>Wasting</li>
+                  <li>Diarrhea treatment with ORS</li>
+                </ul>
+              </article>
+
+              <article class="indicator-domain-card">
+                <h3>Adolescent health</h3>
+
+                <ul>
+                  <li>Modern contraceptive use</li>
+                  <li>Adolescents who began childbearing</li>
+                  <li>ANC 4+ among recent adolescent births</li>
+                </ul>
+              </article>
+
+              <article class="indicator-domain-card">
+                <h3>Household and environment</h3>
+
+                <ul>
+                  <li>Improved water access</li>
+                  <li>Improved sanitation</li>
+                  <li>Electricity access</li>
+                </ul>
+              </article>
+
+            </div>
+          </section>
+
+          <section
+            class="project-case-section"
+            id="dashboard-gallery"
+          >
+            <p class="section-label">Dashboard Gallery</p>
+
+            <h2>Interactive reporting outputs</h2>
+
+            <p>
+              The dashboard was organized into thematic views so users
+              could compare counties, review indicators, and identify
+              areas requiring greater attention.
+            </p>
+
+            <div class="dashboard-gallery">
+
+              <figure class="dashboard-gallery-item">
+                <img
+                  src="images/projects/kenya-dhs-mncah-overview.png"
+                  alt="Overview page of the Kenya DHS MNCAH dashboard"
+                >
+
+                <figcaption>
+                  Overview of county-level MNCAH performance
+                </figcaption>
+              </figure>
+
+              <figure class="dashboard-gallery-item">
+                <img
+                  src="images/projects/maternal-health.png"
+                  alt="Maternal health dashboard for the Kenya DHS MNCAH project"
+                >
+
+                <figcaption>
+                  Maternal-health indicators and county comparisons
+                </figcaption>
+              </figure>
+
+              <figure class="dashboard-gallery-item">
+                <img
+                  src="images/projects/child-health.png"
+                  alt="Child health dashboard for the Kenya DHS MNCAH project"
+                >
+
+                <figcaption>
+                  Child-health indicators, rankings, and equity patterns
+                </figcaption>
+              </figure>
+
+              <figure class="dashboard-gallery-item">
+                <img
+                  src="images/projects/adolescent-environmental.png"
+                  alt="Adolescent and environmental dashboard for the Kenya DHS MNCAH project"
+                >
+
+                <figcaption>
+                  Adolescent, household, and environmental indicators
+                </figcaption>
+              </figure>
+
+            </div>
+          </section>
+
+          <section class="project-case-section">
+            <p class="section-label">Analytical Value</p>
+
+            <h2>What the project demonstrates</h2>
+
+            <ul class="project-detail-list">
+              <li>
+                Application of complex survey methods to national microdata.
+              </li>
+
+              <li>
+                Reproducible county-level indicator estimation in R.
+              </li>
+
+              <li>
+                Responsible communication of uncertainty through
+                confidence intervals.
+              </li>
+
+              <li>
+                Geospatial integration of survey estimates.
+              </li>
+
+              <li>
+                Translation of statistical outputs into
+                interactive Power BI dashboards.
+              </li>
+
+              <li>
+                Clear communication of geographic inequalities
+                for policy and programme audiences.
+              </li>
+            </ul>
+          </section>
+
+          <section class="project-case-section">
+            <p class="section-label">Challenges</p>
+
+            <h2>Key technical challenges</h2>
+
+            <ul class="project-detail-list">
+              <li>
+                Aligning DHS variable coding across different files.
+              </li>
+
+              <li>
+                Correctly applying survey weights and design variables.
+              </li>
+
+              <li>
+                Managing small county-level sample sizes for some indicators.
+              </li>
+
+              <li>
+                Interpreting differences where confidence intervals overlap.
+              </li>
+
+              <li>
+                Matching county names between survey outputs
+                and geographic boundary files.
+              </li>
+
+              <li>
+                Structuring results for use in Power BI.
+              </li>
+            </ul>
+          </section>
+
+          <section class="project-case-section">
+            <p class="section-label">Limitations</p>
+
+            <h2>Important interpretation considerations</h2>
+
+            <ul class="project-detail-list">
+              <li>
+                The analysis reflects Kenya DHS 2014 data
+                and should not be treated as current-year estimates.
+              </li>
+
+              <li>
+                Some county estimates have wide confidence intervals
+                because of smaller effective sample sizes.
+              </li>
+
+              <li>
+                Survey estimates describe associations and coverage,
+                not causal relationships.
+              </li>
+
+              <li>
+                Dashboard comparisons should be interpreted together
+                with uncertainty intervals.
+              </li>
+            </ul>
+          </section>
+
+        </div>
+
+        <aside class="project-case-study-sidebar">
+
+          <section class="project-sidebar-card">
+            <p class="section-label">Technologies</p>
+
+            <div class="skills-list compact-skills">
+              <span>R</span>
+              <span>survey</span>
+              <span>srvyr</span>
+              <span>tidyverse</span>
+              <span>ggplot2</span>
+              <span>sf</span>
+              <span>geodata</span>
+              <span>Power BI</span>
+              <span>Excel</span>
+            </div>
+          </section>
+
+          <section class="project-sidebar-card">
+            <p class="section-label">Methods</p>
+
+            <ul class="profile-list">
+              <li>Complex survey analysis</li>
+              <li>Weighted estimation</li>
+              <li>Confidence intervals</li>
+              <li>Indicator construction</li>
+              <li>County-level comparison</li>
+              <li>Geospatial analysis</li>
+              <li>Dashboard development</li>
+            </ul>
+          </section>
+
+          <section class="project-sidebar-card">
+            <p class="section-label">Skills Demonstrated</p>
+
+            <ul class="profile-list">
+              <li>Public-health analytics</li>
+              <li>Survey statistics</li>
+              <li>R programming</li>
+              <li>Data validation</li>
+              <li>Geospatial visualization</li>
+              <li>Power BI reporting</li>
+              <li>Stakeholder communication</li>
+            </ul>
+          </section>
+
+          <section class="project-sidebar-card">
+
+            <a
+              href="https://github.com/craigthompsonotieno/MNCAH_Kenya_DHS"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="button button-primary project-sidebar-button"
+            >
+              View Source Code
+            </a>
+
+            <a
+              href="projects.html"
+              class="button button-secondary project-sidebar-button"
+            >
+              View All Projects
+            </a>
+
+          </section>
+
+        </aside>
+
+      </div>
+    </section>
+
+    <section class="project-navigation section">
+      <div class="container project-navigation-content">
+
+        <div>
+          <p class="section-label">Next Project</p>
+
+          <h2>World Bank Human Capital Machine Learning</h2>
+        </div>
+
+        <a
+          href="project-world-bank.html"
+          class="button button-light"
+        >
+          View Next Case Study →
+        </a>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+
+      <p>© 2026 Craig Thompson Otieno</p>
+
+      <div class="footer-links">
+        <a href="projects.html">All Projects</a>
+
+        <a
+          href="https://github.com/craigthompsonotieno"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          GitHub
+        </a>
+
+        <a href="contact.html">Contact</a>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

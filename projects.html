@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <meta
+    name="description"
+    content="Explore data science, machine learning, public health, responsible AI, SQL, Excel, and business intelligence projects by Craig Thompson Otieno."
+  >
+
+  <title>Projects | Craig Thompson Otieno</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+  <header class="site-header">
+    <nav class="navbar">
+
+      <a href="index.html" class="logo">
+        Craig Thompson Otieno
+      </a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+      >
+        ☰
+      </button>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="page-hero">
+      <div class="container page-hero-content">
+
+        <p class="section-label">Portfolio Projects</p>
+
+        <h1>
+          Practical data projects across AI, health,
+          development, SQL, and business intelligence.
+        </h1>
+
+        <p>
+          Each project is presented as a case study showing the problem,
+          analytical approach, tools, outputs, and practical value.
+        </p>
+
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+
+        <div class="project-filters" aria-label="Project filters">
+
+          <button
+            class="filter-button active"
+            type="button"
+            data-filter="all"
+          >
+            All Projects
+          </button>
+
+          <button
+            class="filter-button"
+            type="button"
+            data-filter="ai"
+          >
+            AI & Machine Learning
+          </button>
+
+          <button
+            class="filter-button"
+            type="button"
+            data-filter="health"
+          >
+            Public Health
+          </button>
+
+          <button
+            class="filter-button"
+            type="button"
+            data-filter="analytics"
+          >
+            Analytics & BI
+          </button>
+
+        </div>
+
+        <div class="project-grid all-projects-grid">
+
+          <article
+            class="project-card"
+            data-category="ai"
+          >
+
+            <img
+              src="images/projects/responsible-genai.png"
+              alt="Responsible GenAI RAG Chatbot interface"
+              class="project-image"
+            >
+
+            <div class="project-card-content">
+
+              <p class="project-category">
+                Generative AI · NLP · Responsible AI
+              </p>
+
+              <h2>Responsible GenAI RAG Chatbot</h2>
+
+              <p>
+                A retrieval-augmented chatbot designed with safety
+                classification, approved-source retrieval, multilingual
+                testing, human-review routing, and transparent evaluation.
+              </p>
+
+              <div class="technology-tags">
+                <span>Python</span>
+                <span>RAG</span>
+                <span>NLP</span>
+                <span>Streamlit</span>
+                <span>Responsible AI</span>
+              </div>
+
+              <div class="project-actions">
+
+                <a
+                  href="project-responsible-ai.html"
+                  class="button button-primary"
+                >
+                  View Case Study
+                </a>
+
+                <a
+                  href="https://github.com/craigthompsonotieno/Responsible-GenAI-RAG-Chatbot"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="button button-secondary"
+                >
+                  View GitHub
+                </a>
+
+              </div>
+
+            </div>
+          </article>
+
+          <article
+            class="project-card"
+            data-category="health analytics"
+          >
+
+            <img
+              src="images/projects/kenya-dhs-mncah-overview.png"
+              alt="Kenya DHS MNCAH Equity Analysis dashboard"
+              class="project-image"
+            >
+
+            <div class="project-card-content">
+
+              <p class="project-category">
+                Public Health · Survey Statistics · GIS
+              </p>
+
+              <h2>Kenya DHS MNCAH Equity Analysis</h2>
+
+              <p>
+                A county-level analysis of maternal, newborn, child,
+                adolescent, and household health indicators using Kenya DHS
+                data, survey weighting, confidence intervals, mapping,
+                and Power BI dashboards.
+              </p>
+
+              <div class="technology-tags">
+                <span>R</span>
+                <span>DHS</span>
+                <span>Survey Analysis</span>
+                <span>Power BI</span>
+                <span>GIS</span>
+              </div>
+
+              <div class="project-actions">
+
+                <a
+                  href="project-mncah.html"
+                  class="button button-primary"
+                >
+                  View Case Study
+                </a>
+
+                <a
+                  href="https://github.com/craigthompsonotieno/MNCAH_Kenya_DHS"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="button button-secondary"
+                >
+                  View GitHub
+                </a>
+
+              </div>
+
+            </div>
+          </article>
+
+          <article
+            class="project-card"
+            data-category="ai"
+          >
+
+            <img
+              src="images/projects/world-bank-model-performance.png"
+              alt="World Bank Human Capital model performance comparison"
+              class="project-image"
+            >
+
+            <div class="project-card-content">
+
+              <p class="project-category">
+                Machine Learning · Development Data · Stata
+              </p>
+
+              <h2>World Bank Human Capital Machine Learning</h2>
+
+              <p>
+                A reproducible machine-learning workflow using World Bank
+                indicators to explore, prepare, model, and evaluate
+                human-capital outcomes across countries.
+              </p>
+
+              <div class="technology-tags">
+                <span>Stata</span>
+                <span>Machine Learning</span>
+                <span>WDI</span>
+                <span>Feature Engineering</span>
+                <span>Model Evaluation</span>
+              </div>
+
+              <div class="project-actions">
+
+                <a
+                  href="project-world-bank.html"
+                  class="button button-primary"
+                >
+                  View Case Study
+                </a>
+
+                <a
+                  href="https://github.com/craigthompsonotieno/worldbank-human-capital-stata-ml"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="button button-secondary"
+                >
+                  View GitHub
+                </a>
+
+              </div>
+
+            </div>
+          </article>
+
+          <article
+            class="project-card"
+            data-category="ai"
+          >
+
+            <img
+              src="images/projects/sdg-confidence-distribution.png"
+              alt="SDG Dataset Matcher confidence distribution"
+              class="project-image"
+            >
+
+            <div class="project-card-content">
+
+              <p class="project-category">
+                NLP · Text Classification · Sustainable Development
+              </p>
+
+              <h2>SDG Dataset Matcher</h2>
+
+              <p>
+                A natural-language processing pipeline that matches dataset
+                descriptions and metadata to relevant Sustainable Development
+                Goals, supporting faster data discovery and classification.
+              </p>
+
+              <div class="technology-tags">
+                <span>Python</span>
+                <span>NLP</span>
+                <span>Text Classification</span>
+                <span>SDGs</span>
+                <span>Automation</span>
+              </div>
+
+              <div class="project-actions">
+
+                <a
+                  href="project-sdg-matcher.html"
+                  class="button button-primary"
+                >
+                  View Case Study
+                </a>
+
+                <a
+                  href="https://github.com/craigthompsonotieno/SDG-Dataset-Matcher"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="button button-secondary"
+                >
+                  View GitHub
+                </a>
+
+              </div>
+
+            </div>
+          </article>
+
+          <article
+            class="project-card"
+            data-category="analytics"
+          >
+
+            <img
+              src="images/projects/maji-ndogo-national-analysis.png"
+              alt="Maji Ndogo national water access dashboard"
+              class="project-image"
+            >
+
+            <div class="project-card-content">
+
+              <p class="project-category">
+                SQL Analytics · Infrastructure · Power BI
+              </p>
+
+              <h2>Maji Ndogo Water Access Analysis</h2>
+
+              <p>
+                An end-to-end analysis of more than 60,000 water-service
+                records covering access, queue times, pollution, data
+                integrity, repair prioritization, and operational reporting.
+              </p>
+
+              <div class="technology-tags">
+                <span>MySQL</span>
+                <span>Python</span>
+                <span>Power BI</span>
+                <span>Data Validation</span>
+                <span>Infrastructure</span>
+              </div>
+
+              <div class="project-actions">
+
+                <a
+                  href="project-maji-ndogo.html"
+                  class="button button-primary"
+                >
+                  View Case Study
+                </a>
+
+                <a
+                  href="https://github.com/craigthompsonotieno/Maji_Ndogo"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="button button-secondary"
+                >
+                  View GitHub
+                </a>
+
+              </div>
+
+            </div>
+          </article>
+
+          <article
+            class="project-card"
+            data-category="analytics"
+          >
+
+            <img
+              src="images/projects/superstore-dashboard-overview.png"
+              alt="Superstore Sales Excel Dashboard overview"
+              class="project-image"
+            >
+
+            <div class="project-card-content">
+
+              <p class="project-category">
+                Excel · Sales Analytics · Business Intelligence
+              </p>
+
+              <h2>Superstore Sales Excel Dashboard</h2>
+
+              <p>
+                An interactive Excel dashboard analysing sales, profit,
+                customer segments, categories, regions, discounts, and
+                business performance using pivot tables, charts, slicers,
+                and KPI cards.
+              </p>
+
+              <div class="technology-tags">
+                <span>Excel</span>
+                <span>Pivot Tables</span>
+                <span>Dashboards</span>
+                <span>KPI Reporting</span>
+                <span>Sales Analytics</span>
+              </div>
+
+              <div class="project-actions">
+
+                <a
+                  href="project-superstore-dashboard.html"
+                  class="button button-primary"
+                >
+                  View Case Study
+                </a>
+
+                <a
+                  href="https://github.com/craigthompsonotieno/Superstore-Sales-Excel-Dashboard"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="button button-secondary"
+                >
+                  View GitHub
+                </a>
+
+              </div>
+
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <section class="call-to-action section">
+      <div class="container call-to-action-content">
+
+        <div>
+          <p class="section-label">Technical Profile</p>
+
+          <h2>
+            Explore the tools, methods, and analytical capabilities
+            behind these projects.
+          </h2>
+        </div>
+
+        <a href="skills.html" class="button button-light">
+          View Skills
+        </a>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+
+      <p>© 2026 Craig Thompson Otieno</p>
+
+      <div class="footer-links">
+
+        <a
+          href="https://github.com/craigthompsonotieno"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          GitHub
+        </a>
+
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/projects.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <meta
+    name="description"
+    content="Case study of Craig Thompson Otieno's Maji Ndogo Water Access Analysis using MySQL, Python, Power BI, operational analytics, queue-time analysis, and data-integrity investigation."
+  >
+
+  <title>
+    Maji Ndogo Water Access Analysis | Craig Thompson Otieno
+  </title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+  <header class="site-header">
+    <nav class="navbar">
+
+      <a href="index.html" class="logo">
+        Craig Thompson Otieno
+      </a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+      >
+        ☰
+      </button>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="project-detail-hero">
+      <div class="container">
+
+        <a href="projects.html" class="project-back-link">
+          ← Back to all projects
+        </a>
+
+        <div class="project-detail-hero-grid">
+
+          <div>
+            <p class="section-label">
+              SQL Analytics · Infrastructure · Business Intelligence
+            </p>
+
+            <h1>Maji Ndogo Water Access Analysis</h1>
+
+            <p class="project-detail-introduction">
+              An end-to-end analysis of more than 60,000 water-service
+              records using MySQL, Python, and Power BI to examine
+              national water access, queue times, infrastructure priorities,
+              pollution risks, and data-integrity concerns.
+            </p>
+
+            <div class="technology-tags project-detail-tags">
+              <span>MySQL</span>
+              <span>Python</span>
+              <span>Power BI</span>
+              <span>SQL</span>
+              <span>Data Validation</span>
+              <span>Operational Analytics</span>
+              <span>Infrastructure</span>
+              <span>Dashboarding</span>
+            </div>
+
+            <div class="project-detail-actions">
+
+              <a
+                href="https://github.com/craigthompsonotieno/Maji_Ndogo"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="button button-primary"
+              >
+                View GitHub Repository
+              </a>
+
+              <a
+                href="#maji-gallery"
+                class="button button-secondary"
+              >
+                View Dashboard Gallery
+              </a>
+
+            </div>
+          </div>
+
+          <div class="project-detail-visual">
+            <img
+              src="images/projects/maji-ndogo-national-analysis.png"
+              alt="National overview dashboard for the Maji Ndogo water access analysis"
+              class="project-hero-image"
+            >
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <section class="project-summary-strip">
+      <div class="container project-summary-grid">
+
+        <div>
+          <span class="summary-label">Dataset Size</span>
+          <strong>60,000+ Records</strong>
+        </div>
+
+        <div>
+          <span class="summary-label">Primary Database</span>
+          <strong>MySQL</strong>
+        </div>
+
+        <div>
+          <span class="summary-label">Visualization</span>
+          <strong>Power BI</strong>
+        </div>
+
+        <div>
+          <span class="summary-label">Focus</span>
+          <strong>Water Access and Operations</strong>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container project-case-study-layout">
+
+        <div class="project-case-study-main">
+
+          <section class="project-case-section">
+            <p class="section-label">Overview</p>
+
+            <h2>Project background</h2>
+
+            <p>
+              Reliable access to safe water depends on more than the
+              availability of water sources. It also depends on queue times,
+              water quality, infrastructure condition, operational performance,
+              and the integrity of the data used to guide decisions.
+            </p>
+
+            <p>
+              This project analysed a large simulated water-services database
+              containing information on water sources, visits, locations,
+              employees, water quality, auditor records, and service conditions.
+            </p>
+
+            <p>
+              The analysis combined SQL investigation, Python-based checks,
+              and Power BI reporting to identify patterns, operational risks,
+              and priorities for intervention.
+            </p>
+          </section>
+
+          <section class="project-case-section">
+            <p class="section-label">The Problem</p>
+
+            <h2>Turning operational water data into practical decisions</h2>
+
+            <p>
+              Water-service datasets often contain many linked tables,
+              inconsistent records, repeat visits, and operational indicators
+              that are difficult to interpret in isolation.
+            </p>
+
+            <p>
+              The project focused on several practical questions:
+            </p>
+
+            <ul class="project-detail-list">
+              <li>
+                Which locations have the greatest water-access challenges?
+              </li>
+
+              <li>
+                Where are queue times longest and when do they occur?
+              </li>
+
+              <li>
+                Which water sources should be prioritized for repair?
+              </li>
+
+              <li>
+                Which records indicate pollution or water-quality concerns?
+              </li>
+
+              <li>
+                Are there inconsistencies between survey visits
+                and independent audit records?
+              </li>
+
+              <li>
+                Which employee or fieldwork patterns require investigation?
+              </li>
+            </ul>
+          </section>
+
+          <section class="project-case-section">
+            <p class="section-label">Data Structure</p>
+
+            <h2>Relational water-services database</h2>
+
+            <p>
+              The project used a relational database containing multiple
+              connected tables covering infrastructure, visits, location,
+              employees, quality testing, and independent auditing.
+            </p>
+
+            <div class="metric-grid">
+
+              <article class="metric-card">
+                <span>Water sources</span>
+                <p>
+                  Source type, condition, population served,
+                  and infrastructure characteristics.
+                </p>
+              </article>
+
+              <article class="metric-card">
+                <span>Visits</span>
+                <p>
+                  Field visits, visit order, queue times,
+                  and employee activity.
+                </p>
+              </article>
+
+              <article class="metric-card">
+                <span>Water quality</span>
+                <p>
+                  Pollution findings, biological contamination,
+                  and quality-assessment results.
+                </p>
+              </article>
+
+              <article class="metric-card">
+                <span>Audit records</span>
+                <p>
+                  Independent records used to validate
+                  and investigate field observations.
+                </p>
+              </article>
+
+            </div>
+          </section>
+
+          <section class="project-case-section">
+            <p class="section-label">Workflow</p>
+
+            <h2>End-to-end analytical process</h2>
+
+            <div class="workflow-list">
+
+              <article class="workflow-step">
+                <span>01</span>
+
+                <div>
+                  <h3>Database exploration</h3>
+
+                  <p>
+                    Reviewed table structures, keys, relationships,
+                    variable meanings, and row counts.
+                  </p>
+                </div>
+              </article>
+
+              <article class="workflow-step">
+                <span>02</span>
+
+                <div>
+                  <h3>SQL data extraction</h3>
+
+                  <p>
+                    Joined related tables and created analysis-ready
+                    views for access, queues, quality, and audits.
+                  </p>
+                </div>
+              </article>
+
+              <article class="workflow-step">
+                <span>03</span>
+
+                <div>
+                  <h3>Data validation</h3>
+
+                  <p>
+                    Checked duplicates, missing records, inconsistent
+                    visit sequences, and unexpected values.
+                  </p>
+                </div>
+              </article>
+
+              <article class="workflow-step">
+                <span>04</span>
+
+                <div>
+                  <h3>Operational analysis</h3>
+
+                  <p>
+                    Analysed water-source distribution, population served,
+                    queue times, visit patterns, and location-level performance.
+                  </p>
+                </div>
+              </article>
+
+              <article class="workflow-step">
+                <span>05</span>
+
+                <div>
+                  <h3>Quality and pollution review</h3>
+
+                  <p>
+                    Investigated contamination indicators,
+                    pollution categories, and records requiring action.
+                  </p>
+                </div>
+              </article>
+
+              <article class="workflow-step">
+                <span>06</span>
+
+                <div>
+                  <h3>Integrity investigation</h3>
+
+                  <p>
+                    Compared survey records with audit data
+                    to identify suspicious differences and potential misconduct.
+                  </p>
+                </div>
+              </article>
+
+              <article class="workflow-step">
+                <span>07</span>
+
+                <div>
+                  <h3>Power BI reporting</h3>
+
+                  <p>
+                    Built dashboards for national performance,
+                    queue analysis, service priorities,
+                    and data-integrity review.
+                  </p>
+                </div>
+              </article>
+
+            </div>
+          </section>
+
+          <section class="project-case-section">
+            <p class="section-label">National Analysis</p>
+
+            <h2>Understanding water-access patterns</h2>
+
+            <p>
+              The national dashboard provides a broad overview of
+              water-source types, population coverage, geographic performance,
+              and service conditions.
+            </p>
+
+            <ul class="project-detail-list">
+              <li>
+                Compared access across provinces, towns, and rural areas.
+              </li>
+
+              <li>
+                Reviewed the population served by each water-source type.
+              </li>
+
+              <li>
+                Identified communities relying on unsafe or unreliable sources.
+              </li>
+
+              <li>
+                Examined variation in infrastructure condition and service quality.
+              </li>
+
+              <li>
+                Created high-level indicators for decision-makers.
+              </li>
+            </ul>
+          </section>
+
+          <section class="project-case-section">
+            <p class="section-label">Queue-Time Analysis</p>
+
+            <h2>Identifying where and when people wait longest</h2>
+
+            <p>
+              Queue times are an important measure of the real burden
+              experienced by households seeking water.
+            </p>
+
+            <p>
+              The analysis reviewed waiting times by source type,
+              day, time period, and location to identify patterns
+              that could support targeted operational improvements.
+            </p>
+
+            <div class="metric-grid">
+
+              <article class="metric-card">
+                <span>Location comparison</span>
+                <p>
+                  Identified areas with consistently high waiting times.
+                </p>
+              </article>
+
+              <article class="metric-card">
+                <span>Time patterns</span>
+                <p>
+                  Compared queues across days and hours.
+                </p>
+              </article>
+
+              <article class="metric-card">
+                <span>Source type</span>
+                <p>
+                  Reviewed which types of water points generated
+                  the greatest delays.
+                </p>
+              </article>
+
+              <article class="metric-card">
+                <span>Operational use</span>
+                <p>
+                  Supported decisions on repairs, upgrades,
+                  and additional water points.
+                </p>
+              </article>
+
+            </div>
+          </section>
+
+          <section class="project-case-section">
+            <p class="section-label">Data Integrity</p>
+
+            <h2>Investigating suspicious records and possible misconduct</h2>
+
+            <p>
+              One of the strongest parts of the project involved comparing
+              field survey records with independent audit information.
+            </p>
+
+            <p>
+              Differences between the two sources were used to identify
+              records requiring further review, including potential
+              inconsistencies in quality assessments and employee reporting.
+            </p>
+
+            <ul class="project-detail-list">
+              <li>
+                Compared employee records with independent audit outcomes.
+              </li>
+
+              <li>
+                Identified unusually large discrepancies between sources.
+              </li>
+
+              <li>
+                Reviewed repeated or suspicious fieldwork patterns.
+              </li>
+
+              <li>
+                Isolated records associated with possible misconduct.
+              </li>
+
+              <li>
+                Created visual outputs to support further investigation.
+              </li>
+            </ul>
+          </section>
+
+          <section
+            class="project-case-section"
+            id="maji-gallery"
+          >
+            <p class="section-label">Dashboard Gallery</p>
+
+            <h2>Selected analytical outputs</h2>
+
+            <p>
+              The project produced dashboards covering national access,
+              queue-time patterns, and data-integrity concerns.
+            </p>
+
+            <div class="dashboard-gallery">
+
+              <figure class="dashboard-gallery-item">
+                <img
+                  src="images/projects/maji-ndogo-national-analysis.png"
+                  alt="National water access dashboard for the Maji Ndogo project"
+                >
+
+                <figcaption>
+                  National overview of water access and service conditions
+                </figcaption>
+              </figure>
+
+              <figure class="dashboard-gallery-item">
+                <img
+                  src="images/projects/maji-ndogo-queue-times.png"
+                  alt="Queue-time analysis dashboard for the Maji Ndogo project"
+                >
+
+                <figcaption>
+                  Queue-time patterns by location, source, and time period
+                </figcaption>
+              </figure>
+
+              <figure class="dashboard-gallery-item">
+                <img
+                  src="images/projects/crime-related-data.png"
+                  alt="Data-integrity and corruption-risk analysis for the Maji Ndogo project"
+                >
+
+                <figcaption>
+                  Data-integrity review and investigation of suspicious records
+                </figcaption>
+              </figure>
+
+            </div>
+          </section>
+
+          <section class="project-case-section">
+            <p class="section-label">Analytical Value</p>
+
+            <h2>What the project demonstrates</h2>
+
+            <ul class="project-detail-list">
+              <li>
+                Complex SQL joins across a relational database.
+              </li>
+
+              <li>
+                End-to-end operational data analysis.
+              </li>
+
+              <li>
+                Validation using independent audit records.
+              </li>
+
+              <li>
+                Investigation of suspicious data patterns.
+              </li>
+
+              <li>
+                Queue-time and service-access analytics.
+              </li>
+
+              <li>
+                Translation of database outputs into Power BI dashboards.
+              </li>
+
+              <li>
+                Clear communication of infrastructure priorities.
+              </li>
+            </ul>
+          </section>
+
+          <section class="project-case-section">
+            <p class="section-label">Challenges</p>
+
+            <h2>Key technical challenges</h2>
+
+            <ul class="project-detail-list">
+              <li>
+                Understanding relationships across many database tables.
+              </li>
+
+              <li>
+                Preventing duplicate records after complex joins.
+              </li>
+
+              <li>
+                Distinguishing first visits from repeated observations.
+              </li>
+
+              <li>
+                Interpreting audit discrepancies responsibly.
+              </li>
+
+              <li>
+                Summarizing operational data at multiple geographic levels.
+              </li>
+
+              <li>
+                Structuring SQL outputs for efficient use in Power BI.
+              </li>
+            </ul>
+          </section>
+
+          <section class="project-case-section">
+            <p class="section-label">Limitations</p>
+
+            <h2>Important interpretation considerations</h2>
+
+            <ul class="project-detail-list">
+              <li>
+                The project uses simulated data rather than live government data.
+              </li>
+
+              <li>
+                Suspicious records indicate the need for review,
+                not automatic proof of wrongdoing.
+              </li>
+
+              <li>
+                Some indicators depend on the completeness
+                and accuracy of field records.
+              </li>
+
+              <li>
+                Operational recommendations require local context
+                and infrastructure-cost information.
+              </li>
+
+              <li>
+                Dashboard findings should be combined
+                with engineering and programme expertise.
+              </li>
+            </ul>
+          </section>
+
+          <section class="project-case-section">
+            <p class="section-label">Future Development</p>
+
+            <h2>Potential improvements</h2>
+
+            <ul class="project-detail-list">
+              <li>
+                Add predictive maintenance models for infrastructure failure.
+              </li>
+
+              <li>
+                Develop a repair-prioritization scoring framework.
+              </li>
+
+              <li>
+                Add automated anomaly detection for field records.
+              </li>
+
+              <li>
+                Incorporate geospatial travel-time and population data.
+              </li>
+
+              <li>
+                Add cost estimates and intervention scenarios.
+              </li>
+
+              <li>
+                Build a live operational monitoring dashboard.
+              </li>
+            </ul>
+          </section>
+
+        </div>
+
+        <aside class="project-case-study-sidebar">
+
+          <section class="project-sidebar-card">
+            <p class="section-label">Technologies</p>
+
+            <div class="skills-list compact-skills">
+              <span>MySQL</span>
+              <span>SQL</span>
+              <span>Python</span>
+              <span>Power BI</span>
+              <span>Excel</span>
+              <span>GitHub</span>
+            </div>
+          </section>
+
+          <section class="project-sidebar-card">
+            <p class="section-label">Methods</p>
+
+            <ul class="profile-list">
+              <li>Relational data analysis</li>
+              <li>Complex SQL joins</li>
+              <li>Data validation</li>
+              <li>Queue-time analysis</li>
+              <li>Water-quality review</li>
+              <li>Audit comparison</li>
+              <li>Anomaly investigation</li>
+              <li>Dashboard development</li>
+            </ul>
+          </section>
+
+          <section class="project-sidebar-card">
+            <p class="section-label">Skills Demonstrated</p>
+
+            <ul class="profile-list">
+              <li>SQL analytics</li>
+              <li>Operational analysis</li>
+              <li>Data-quality assurance</li>
+              <li>Investigative analytics</li>
+              <li>Power BI reporting</li>
+              <li>Infrastructure prioritization</li>
+              <li>Stakeholder communication</li>
+            </ul>
+          </section>
+
+          <section class="project-sidebar-card">
+
+            <a
+              href="https://github.com/craigthompsonotieno/Maji_Ndogo"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="button button-primary project-sidebar-button"
+            >
+              View Source Code
+            </a>
+
+            <a
+              href="projects.html"
+              class="button button-secondary project-sidebar-button"
+            >
+              View All Projects
+            </a>
+
+          </section>
+
+        </aside>
+
+      </div>
+    </section>
+
+    <section class="project-navigation section">
+      <div class="container project-navigation-content">
+
+        <div>
+          <p class="section-label">Next Project</p>
+
+          <h2>Superstore Sales Excel Dashboard</h2>
+        </div>
+
+        <a
+          href="project-superstore-dashboard.html"
+          class="button button-light"
+        >
+          View Next Case Study →
+        </a>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+
+      <p>© 2026 Craig Thompson Otieno</p>
+
+      <div class="footer-links">
+        <a href="projects.html">All Projects</a>
+
+        <a
+          href="https://github.com/craigthompsonotieno"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          GitHub
+        </a>
+
+        <a href="contact.html">Contact</a>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
