@@ -358,3 +358,31 @@
       height: 260px;
     }
   }
+  @media (max-width: 520px) {
+    .site-logo {
+      width: 36px;
+      height: 36px;
+    }
+  
+    .site-brand {
+      gap: 8px;
+    }
+  
+    .site-brand span {
+      max-width: 155px;
+      font-size: 0.88rem;
+    }
+  }
+  @media (max-width: 768px) {
+    .project-card .project-image {
+      height: 180px;
+    }
+  
+    .project-hero-image {
+      max-height: 300px;
+    }
+  
+    .dashboard-gallery-item img {
+      max-height: 340px;
+    }
+  }

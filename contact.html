@@ -10,15 +10,60 @@
 
   <meta
     name="description"
-    content="Contact Craig Thompson Otieno for data science, statistical analysis, machine learning, responsible AI, public health analytics, and business intelligence opportunities."
+    content="Contact Craig Thompson Otieno for data science, statistical analysis, machine learning, responsible AI, public health analytics, research, and business intelligence opportunities."
+  >
+
+  <meta
+    property="og:title"
+    content="Contact Craig Thompson Otieno"
+  >
+
+  <meta
+    property="og:description"
+    content="Contact Craig Thompson Otieno regarding data science, analytics, statistics, machine learning, responsible AI, and research opportunities."
+  >
+
+  <meta
+    property="og:type"
+    content="website"
+  >
+
+  <meta
+    property="og:url"
+    content="https://craig-data-portfolio.vercel.app/contact.html"
+  >
+
+  <meta
+    property="og:site_name"
+    content="Craig Thompson Otieno Data Science Portfolio"
+  >
+
+  <meta
+    property="og:image"
+    content="https://craig-data-portfolio.vercel.app/images/logo/ct-logo.png"
+  >
+
+  <meta
+    name="twitter:card"
+    content="summary_large_image"
+  >
+
+  <meta
+    name="theme-color"
+    content="#0f766e"
   >
 
   <title>Contact | Craig Thompson Otieno</title>
 
+  <link
+    rel="icon"
+    type="image/png"
+    href="images/logo/ct-logo.png"
+  >
+
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/responsive.css">
 
-  <!-- Font Awesome icons -->
   <link
     rel="stylesheet"
     href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
@@ -27,32 +72,30 @@
   <style>
     .contact-page-grid {
       display: grid;
-      grid-template-columns: minmax(0, 1fr) minmax(320px, 0.85fr);
-      gap: 40px;
+      grid-template-columns: minmax(0, 1.15fr) minmax(310px, 0.85fr);
+      gap: 36px;
       align-items: start;
     }
 
-    .contact-introduction {
-      max-width: 760px;
-      margin-bottom: 32px;
-      color: var(--text-muted);
-      line-height: 1.8;
-    }
-
-    .contact-panel {
-      padding: 32px;
+    .contact-panel,
+    .contact-opportunities-card {
       border: 1px solid var(--border);
       border-radius: 18px;
       background-color: var(--white);
       box-shadow: var(--shadow);
     }
 
-    .contact-panel h2 {
+    .contact-panel {
+      padding: 34px;
+    }
+
+    .contact-panel h2,
+    .contact-opportunities-card h2 {
       margin-bottom: 14px;
     }
 
-    .contact-panel > p {
-      margin-bottom: 24px;
+    .contact-introduction {
+      margin-bottom: 26px;
       color: var(--text-muted);
       line-height: 1.75;
     }
@@ -69,7 +112,7 @@
       align-items: center;
       justify-content: center;
       gap: 10px;
-      min-height: 52px;
+      min-height: 54px;
       padding: 13px 18px;
       border-radius: 10px;
       color: #ffffff;
@@ -82,7 +125,7 @@
     }
 
     .contact-social-button i {
-      font-size: 1.3rem;
+      font-size: 1.28rem;
     }
 
     .contact-social-button:hover {
@@ -115,8 +158,8 @@
 
     .contact-details-list {
       display: grid;
-      gap: 18px;
-      margin: 26px 0 0;
+      gap: 14px;
+      margin: 30px 0 0;
       padding: 0;
       list-style: none;
     }
@@ -126,15 +169,16 @@
       align-items: flex-start;
       gap: 14px;
       padding: 16px;
+      border: 1px solid var(--border);
       border-radius: 12px;
       background-color: var(--surface-alt);
     }
 
     .contact-details-list i {
       width: 22px;
-      margin-top: 3px;
+      margin-top: 4px;
       color: var(--primary);
-      font-size: 1.1rem;
+      font-size: 1.08rem;
       text-align: center;
     }
 
@@ -143,8 +187,10 @@
       margin-bottom: 4px;
     }
 
-    .contact-details-list a {
+    .contact-details-list a,
+    .contact-details-list span {
       color: var(--text-muted);
+      line-height: 1.6;
       text-decoration: none;
       overflow-wrap: anywhere;
     }
@@ -153,65 +199,88 @@
       color: var(--primary);
     }
 
-    .availability-card {
-      padding: 28px;
-      border-radius: 18px;
-      background:
-        linear-gradient(
-          135deg,
-          rgba(14, 165, 233, 0.1),
-          rgba(15, 118, 110, 0.08)
-        );
-      border: 1px solid var(--border);
-    }
-
-    .availability-card h2 {
-      margin-bottom: 14px;
-    }
-
-    .availability-card p {
-      color: var(--text-muted);
-      line-height: 1.75;
-    }
-
-    .availability-list {
-      display: grid;
-      gap: 12px;
-      margin: 24px 0 0;
-      padding: 0;
-      list-style: none;
-    }
-
-    .availability-list li {
-      display: flex;
-      align-items: flex-start;
-      gap: 10px;
-      line-height: 1.6;
-    }
-
-    .availability-list i {
-      margin-top: 5px;
-      color: var(--primary);
-    }
-
-    .contact-note {
+    .contact-guidance {
       margin-top: 24px;
-      padding: 18px;
+      padding: 17px 18px;
       border-left: 4px solid var(--primary);
-      border-radius: 8px;
+      border-radius: 0 10px 10px 0;
       background-color: var(--surface-alt);
       color: var(--text-muted);
       line-height: 1.7;
     }
 
-    @media (max-width: 860px) {
+    .contact-opportunities-card {
+      padding: 30px;
+      background:
+        linear-gradient(
+          145deg,
+          rgba(14, 165, 233, 0.08),
+          rgba(15, 118, 110, 0.06)
+        ),
+        var(--white);
+    }
+
+    .contact-opportunities-card > p {
+      color: var(--text-muted);
+      line-height: 1.75;
+    }
+
+    .opportunity-list {
+      display: grid;
+      gap: 13px;
+      margin: 24px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .opportunity-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 11px;
+      line-height: 1.65;
+    }
+
+    .opportunity-list i {
+      margin-top: 5px;
+      color: var(--primary);
+    }
+
+    .contact-resume-box {
+      margin-top: 26px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+
+    .contact-resume-box h3 {
+      margin-bottom: 8px;
+    }
+
+    .contact-resume-box p {
+      margin-bottom: 16px;
+      color: var(--text-muted);
+      line-height: 1.65;
+    }
+
+    .contact-resume-box .button {
+      width: 100%;
+    }
+
+    .contact-privacy-note {
+      margin-top: 18px;
+      color: var(--text-muted);
+      font-size: 0.88rem;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 880px) {
       .contact-page-grid {
         grid-template-columns: 1fr;
       }
     }
 
     @media (max-width: 560px) {
-      .contact-panel {
+      .contact-panel,
+      .contact-opportunities-card {
         padding: 24px 18px;
       }
 
@@ -228,11 +297,27 @@
 
 <body>
 
+  <a href="#main-content" class="skip-link">
+    Skip to main content
+  </a>
+
   <header class="site-header">
     <nav class="navbar">
 
-      <a href="index.html" class="logo">
-        Craig Thompson Otieno
+      <a
+        href="index.html"
+        class="logo site-brand"
+        aria-label="Craig Thompson Otieno homepage"
+      >
+        <img
+          src="images/logo/ct-logo.png"
+          alt=""
+          class="site-logo"
+          width="42"
+          height="42"
+        >
+
+        <span>Craig Thompson Otieno</span>
       </a>
 
       <button
@@ -266,19 +351,27 @@
         </li>
 
         <li>
-          <a href="contact.html" class="active">Contact</a>
+          <a
+            href="contact.html"
+            class="active"
+            aria-current="page"
+          >
+            Contact
+          </a>
         </li>
       </ul>
 
     </nav>
   </header>
 
-  <main>
+  <main id="main-content">
 
     <section class="page-hero">
       <div class="container page-hero-content">
 
-        <p class="section-label">Contact</p>
+        <p class="section-label">
+          Contact
+        </p>
 
         <h1>
           Let’s discuss data, analytics,
@@ -287,7 +380,7 @@
 
         <p>
           I am open to professional opportunities, collaborations,
-          consulting assignments, research projects, and conversations
+          research assignments, consulting projects, and conversations
           about practical data solutions.
         </p>
 
@@ -305,12 +398,14 @@
               Professional Enquiries
             </p>
 
-            <h2>Contact me directly</h2>
+            <h2>
+              Contact me directly
+            </h2>
 
-            <p>
-              Choose your preferred communication platform below.
-              WhatsApp is suitable for a quick introduction, while email
-              is recommended for detailed professional enquiries.
+            <p class="contact-introduction">
+              Choose the communication option that works best for you.
+              Email is recommended for detailed opportunities,
+              while WhatsApp is suitable for a short professional introduction.
             </p>
 
             <div class="contact-social-buttons">
@@ -318,7 +413,7 @@
               <a
                 href="mailto:craigthompsonotieno@gmail.com?subject=Portfolio%20Enquiry"
                 class="contact-social-button email-button"
-                aria-label="Send Craig an email"
+                aria-label="Send Craig Thompson Otieno an email"
               >
                 <i
                   class="fa-solid fa-envelope"
@@ -333,7 +428,7 @@
                 target="_blank"
                 rel="noopener noreferrer"
                 class="contact-social-button github-button"
-                aria-label="View Craig's GitHub profile"
+                aria-label="View Craig Thompson Otieno's GitHub profile"
               >
                 <i
                   class="fa-brands fa-github"
@@ -348,7 +443,7 @@
                 target="_blank"
                 rel="noopener noreferrer"
                 class="contact-social-button linkedin-button"
-                aria-label="View Craig's LinkedIn profile"
+                aria-label="View Craig Thompson Otieno's LinkedIn profile"
               >
                 <i
                   class="fa-brands fa-linkedin-in"
@@ -363,7 +458,7 @@
                 target="_blank"
                 rel="noopener noreferrer"
                 class="contact-social-button whatsapp-button"
-                aria-label="Contact Craig through WhatsApp"
+                aria-label="Contact Craig Thompson Otieno through WhatsApp"
               >
                 <i
                   class="fa-brands fa-whatsapp"
@@ -400,7 +495,10 @@
 
                 <div>
                   <strong>Location</strong>
-                  <span>Nairobi, Kenya</span>
+
+                  <span>
+                    Nairobi, Kenya
+                  </span>
                 </div>
               </li>
 
@@ -444,23 +542,41 @@
 
             </ul>
 
+            <div class="contact-guidance">
+
+              <strong>
+                Helpful information to include
+              </strong>
+
+              <p>
+                Briefly mention the opportunity or project,
+                the type of contribution required,
+                the expected timeline,
+                and the most suitable way to continue the conversation.
+              </p>
+
+            </div>
+
           </section>
 
-          <aside class="availability-card">
+          <aside class="contact-opportunities-card">
 
             <p class="section-label">
               Opportunities
             </p>
 
-            <h2>Areas where I can contribute</h2>
+            <h2>
+              Areas where I can contribute
+            </h2>
 
             <p>
               My background combines statistics, data science,
-              public-health analytics, machine learning, responsible AI,
-              automated data workflows, and business intelligence.
+              public-health analytics, machine learning,
+              responsible AI, data-quality assessment,
+              automated workflows, and business intelligence.
             </p>
 
-            <ul class="availability-list">
+            <ul class="opportunity-list">
 
               <li>
                 <i
@@ -469,7 +585,7 @@
                 ></i>
 
                 <span>
-                  Data science and machine-learning opportunities
+                  Data science and machine-learning projects
                 </span>
               </li>
 
@@ -480,7 +596,7 @@
                 ></i>
 
                 <span>
-                  Statistical and complex-survey analysis
+                  Statistical analysis and complex-survey research
                 </span>
               </li>
 
@@ -491,7 +607,7 @@
                 ></i>
 
                 <span>
-                  Public-health and development analytics
+                  Public-health, development, and human-rights analytics
                 </span>
               </li>
 
@@ -502,7 +618,7 @@
                 ></i>
 
                 <span>
-                  Power BI dashboards and automated reporting
+                  Power BI, Excel, and analytical dashboard development
                 </span>
               </li>
 
@@ -513,7 +629,7 @@
                 ></i>
 
                 <span>
-                  Responsible AI and NLP applications
+                  Responsible AI, NLP, and retrieval-based applications
                 </span>
               </li>
 
@@ -524,16 +640,49 @@
                 ></i>
 
                 <span>
-                  Python, R, SQL, Stata, and Excel workflows
+                  Python, R, SQL, Stata, and reproducible data workflows
+                </span>
+              </li>
+
+              <li>
+                <i
+                  class="fa-solid fa-circle-check"
+                  aria-hidden="true"
+                ></i>
+
+                <span>
+                  Data validation, automated reporting, and technical documentation
                 </span>
               </li>
 
             </ul>
 
-            <div class="contact-note">
-              When contacting me, briefly mention the opportunity,
-              project, expected contribution, and preferred timeline.
+            <div class="contact-resume-box">
+
+              <h3>
+                Review my experience
+              </h3>
+
+              <p>
+                View my online resume or download the PDF
+                for a summary of my experience, education,
+                technical skills, and project work.
+              </p>
+
+              <a
+                href="resume.html"
+                class="button button-primary"
+              >
+                View Resume
+              </a>
+
             </div>
+
+            <p class="contact-privacy-note">
+              WhatsApp is intended for professional enquiries.
+              Please avoid sharing confidential or sensitive information
+              in the first message.
+            </p>
 
           </aside>
 
@@ -546,11 +695,16 @@
       <div class="container call-to-action-content">
 
         <div>
-          <p class="section-label">Explore My Work</p>
+
+          <p class="section-label">
+            Explore My Work
+          </p>
 
           <h2>
-            Review my portfolio projects and technical case studies.
+            Review my portfolio projects,
+            analytical methods, and technical case studies.
           </h2>
+
         </div>
 
         <a
@@ -592,6 +746,10 @@
 
         <a href="projects.html">
           Projects
+        </a>
+
+        <a href="resume.html">
+          Resume
         </a>
 
       </div>

@@ -13,7 +13,55 @@
     content="Explore data science, machine learning, public health, responsible AI, SQL, Excel, and business intelligence projects by Craig Thompson Otieno."
   >
 
-  <title>Projects | Craig Thompson Otieno</title>
+  <meta
+    property="og:title"
+    content="Data Science Projects | Craig Thompson Otieno"
+  >
+
+  <meta
+    property="og:description"
+    content="Explore practical projects in responsible AI, machine learning, public health, survey statistics, SQL, Excel, and business intelligence."
+  >
+
+  <meta
+    property="og:type"
+    content="website"
+  >
+
+  <meta
+    property="og:url"
+    content="https://craig-data-portfolio.vercel.app/projects.html"
+  >
+
+  <meta
+    property="og:site_name"
+    content="Craig Thompson Otieno Data Science Portfolio"
+  >
+
+  <meta
+    property="og:image"
+    content="https://craig-data-portfolio.vercel.app/images/projects/responsible-genai.png"
+  >
+
+  <meta
+    name="twitter:card"
+    content="summary_large_image"
+  >
+
+  <meta
+    name="theme-color"
+    content="#0f766e"
+  >
+
+  <title>
+    Projects | Craig Thompson Otieno
+  </title>
+
+  <link
+    rel="icon"
+    type="image/png"
+    href="images/logo/ct-logo.png"
+  >
 
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/responsive.css">
@@ -21,11 +69,32 @@
 
 <body>
 
+  <a
+    href="#main-content"
+    class="skip-link"
+  >
+    Skip to main content
+  </a>
+
   <header class="site-header">
     <nav class="navbar">
 
-      <a href="index.html" class="logo">
-        Craig Thompson Otieno
+      <a
+        href="index.html"
+        class="logo site-brand"
+        aria-label="Craig Thompson Otieno homepage"
+      >
+        <img
+          src="images/logo/ct-logo.png"
+          alt=""
+          class="site-logo"
+          width="42"
+          height="42"
+        >
+
+        <span>
+          Craig Thompson Otieno
+        </span>
       </a>
 
       <button
@@ -38,23 +107,60 @@
       </button>
 
       <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="projects.html" class="active">Projects</a></li>
-        <li><a href="skills.html">Skills</a></li>
-        <li><a href="resume.html">Resume</a></li>
-        <li><a href="contact.html">Contact</a></li>
+
+        <li>
+          <a href="index.html">
+            Home
+          </a>
+        </li>
+
+        <li>
+          <a href="about.html">
+            About
+          </a>
+        </li>
+
+        <li>
+          <a
+            href="projects.html"
+            class="active"
+            aria-current="page"
+          >
+            Projects
+          </a>
+        </li>
+
+        <li>
+          <a href="skills.html">
+            Skills
+          </a>
+        </li>
+
+        <li>
+          <a href="resume.html">
+            Resume
+          </a>
+        </li>
+
+        <li>
+          <a href="contact.html">
+            Contact
+          </a>
+        </li>
+
       </ul>
 
     </nav>
   </header>
 
-  <main>
+  <main id="main-content">
 
     <section class="page-hero">
       <div class="container page-hero-content">
 
-        <p class="section-label">Portfolio Projects</p>
+        <p class="section-label">
+          Portfolio Projects
+        </p>
 
         <h1>
           Practical data projects across AI, health,
@@ -62,8 +168,8 @@
         </h1>
 
         <p>
-          Each project is presented as a case study showing the problem,
-          analytical approach, tools, outputs, and practical value.
+          Each project presents the problem, analytical approach,
+          tools, workflow, outputs, limitations, and practical value.
         </p>
 
       </div>
@@ -72,12 +178,16 @@
     <section class="section">
       <div class="container">
 
-        <div class="project-filters" aria-label="Project filters">
+        <div
+          class="project-filters"
+          aria-label="Filter projects by category"
+        >
 
           <button
             class="filter-button active"
             type="button"
             data-filter="all"
+            aria-pressed="true"
           >
             All Projects
           </button>
@@ -86,14 +196,16 @@
             class="filter-button"
             type="button"
             data-filter="ai"
+            aria-pressed="false"
           >
-            AI & Machine Learning
+            AI &amp; Machine Learning
           </button>
 
           <button
             class="filter-button"
             type="button"
             data-filter="health"
+            aria-pressed="false"
           >
             Public Health
           </button>
@@ -102,14 +214,16 @@
             class="filter-button"
             type="button"
             data-filter="analytics"
+            aria-pressed="false"
           >
-            Analytics & BI
+            Analytics &amp; BI
           </button>
 
         </div>
 
         <div class="project-grid all-projects-grid">
 
+          <!-- Responsible GenAI -->
           <article
             class="project-card"
             data-category="ai"
@@ -119,6 +233,9 @@
               src="images/projects/responsible-genai.png"
               alt="Responsible GenAI RAG Chatbot interface"
               class="project-image"
+              width="1200"
+              height="675"
+              loading="lazy"
             >
 
             <div class="project-card-content">
@@ -127,12 +244,23 @@
                 Generative AI · NLP · Responsible AI
               </p>
 
-              <h2>Responsible GenAI RAG Chatbot</h2>
+              <h2>
+                Responsible GenAI RAG Chatbot
+              </h2>
 
               <p>
                 A retrieval-augmented chatbot designed with safety
                 classification, approved-source retrieval, multilingual
                 testing, human-review routing, and transparent evaluation.
+              </p>
+
+              <p class="project-result">
+                <strong>
+                  Outcome:
+                </strong>
+
+                Deployed a multilingual, safety-aware RAG prototype
+                with escalation controls and transparent evaluation.
               </p>
 
               <div class="technology-tags">
@@ -149,7 +277,7 @@
                   href="project-responsible-ai.html"
                   class="button button-primary"
                 >
-                  View Case Study
+                  View Project Details
                 </a>
 
                 <a
@@ -164,8 +292,10 @@
               </div>
 
             </div>
+
           </article>
 
+          <!-- Kenya DHS MNCAH -->
           <article
             class="project-card"
             data-category="health analytics"
@@ -175,6 +305,9 @@
               src="images/projects/kenya-dhs-mncah-overview.png"
               alt="Kenya DHS MNCAH Equity Analysis dashboard"
               class="project-image"
+              width="1200"
+              height="675"
+              loading="lazy"
             >
 
             <div class="project-card-content">
@@ -183,13 +316,24 @@
                 Public Health · Survey Statistics · GIS
               </p>
 
-              <h2>Kenya DHS MNCAH Equity Analysis</h2>
+              <h2>
+                Kenya DHS MNCAH Equity Analysis
+              </h2>
 
               <p>
                 A county-level analysis of maternal, newborn, child,
                 adolescent, and household health indicators using Kenya DHS
                 data, survey weighting, confidence intervals, mapping,
                 and Power BI dashboards.
+              </p>
+
+              <p class="project-result">
+                <strong>
+                  Coverage:
+                </strong>
+
+                Produced weighted estimates, uncertainty intervals,
+                maps, and comparisons for all 47 Kenyan counties.
               </p>
 
               <div class="technology-tags">
@@ -206,7 +350,7 @@
                   href="project-mncah.html"
                   class="button button-primary"
                 >
-                  View Case Study
+                  View Project Details
                 </a>
 
                 <a
@@ -221,8 +365,10 @@
               </div>
 
             </div>
+
           </article>
 
+          <!-- World Bank Human Capital -->
           <article
             class="project-card"
             data-category="ai"
@@ -232,6 +378,9 @@
               src="images/projects/world-bank-model-performance.png"
               alt="World Bank Human Capital model performance comparison"
               class="project-image"
+              width="1200"
+              height="675"
+              loading="lazy"
             >
 
             <div class="project-card-content">
@@ -240,12 +389,23 @@
                 Machine Learning · Development Data · Stata
               </p>
 
-              <h2>World Bank Human Capital Machine Learning</h2>
+              <h2>
+                World Bank Human Capital Machine Learning
+              </h2>
 
               <p>
                 A reproducible machine-learning workflow using World Bank
                 indicators to explore, prepare, model, and evaluate
                 human-capital outcomes across countries.
+              </p>
+
+              <p class="project-result">
+                <strong>
+                  Outcome:
+                </strong>
+
+                Compared predictive models and explored cross-country
+                human-capital patterns through a reproducible Stata workflow.
               </p>
 
               <div class="technology-tags">
@@ -262,7 +422,7 @@
                   href="project-world-bank.html"
                   class="button button-primary"
                 >
-                  View Case Study
+                  View Project Details
                 </a>
 
                 <a
@@ -277,8 +437,10 @@
               </div>
 
             </div>
+
           </article>
 
+          <!-- SDG Dataset Matcher -->
           <article
             class="project-card"
             data-category="ai"
@@ -288,6 +450,9 @@
               src="images/projects/sdg-confidence-distribution.png"
               alt="SDG Dataset Matcher confidence distribution"
               class="project-image"
+              width="1200"
+              height="675"
+              loading="lazy"
             >
 
             <div class="project-card-content">
@@ -296,12 +461,23 @@
                 NLP · Text Classification · Sustainable Development
               </p>
 
-              <h2>SDG Dataset Matcher</h2>
+              <h2>
+                SDG Dataset Matcher
+              </h2>
 
               <p>
                 A natural-language processing pipeline that matches dataset
                 descriptions and metadata to relevant Sustainable Development
                 Goals, supporting faster data discovery and classification.
+              </p>
+
+              <p class="project-result">
+                <strong>
+                  Outcome:
+                </strong>
+
+                Automated the matching of dataset metadata to relevant
+                SDGs and generated confidence-based classification outputs.
               </p>
 
               <div class="technology-tags">
@@ -318,7 +494,7 @@
                   href="project-sdg-matcher.html"
                   class="button button-primary"
                 >
-                  View Case Study
+                  View Project Details
                 </a>
 
                 <a
@@ -333,8 +509,10 @@
               </div>
 
             </div>
+
           </article>
 
+          <!-- Maji Ndogo -->
           <article
             class="project-card"
             data-category="analytics"
@@ -342,8 +520,11 @@
 
             <img
               src="images/projects/maji-ndogo-national-analysis.png"
-              alt="Maji Ndogo national water access dashboard"
+              alt="Maji Ndogo national water-access dashboard"
               class="project-image"
+              width="1200"
+              height="675"
+              loading="lazy"
             >
 
             <div class="project-card-content">
@@ -352,12 +533,23 @@
                 SQL Analytics · Infrastructure · Power BI
               </p>
 
-              <h2>Maji Ndogo Water Access Analysis</h2>
+              <h2>
+                Maji Ndogo Water Access Analysis
+              </h2>
 
               <p>
                 An end-to-end analysis of more than 60,000 water-service
                 records covering access, queue times, pollution, data
                 integrity, repair prioritization, and operational reporting.
+              </p>
+
+              <p class="project-result">
+                <strong>
+                  Scale:
+                </strong>
+
+                Analysed more than 60,000 records to identify service gaps,
+                pollution concerns, queue patterns, and repair priorities.
               </p>
 
               <div class="technology-tags">
@@ -374,7 +566,7 @@
                   href="project-maji-ndogo.html"
                   class="button button-primary"
                 >
-                  View Case Study
+                  View Project Details
                 </a>
 
                 <a
@@ -389,8 +581,10 @@
               </div>
 
             </div>
+
           </article>
 
+          <!-- Superstore Dashboard -->
           <article
             class="project-card"
             data-category="analytics"
@@ -400,6 +594,9 @@
               src="images/projects/superstore-dashboard-overview.png"
               alt="Superstore Sales Excel Dashboard overview"
               class="project-image"
+              width="1200"
+              height="675"
+              loading="lazy"
             >
 
             <div class="project-card-content">
@@ -408,13 +605,24 @@
                 Excel · Sales Analytics · Business Intelligence
               </p>
 
-              <h2>Superstore Sales Excel Dashboard</h2>
+              <h2>
+                Superstore Sales Excel Dashboard
+              </h2>
 
               <p>
                 An interactive Excel dashboard analysing sales, profit,
                 customer segments, categories, regions, discounts, and
                 business performance using pivot tables, charts, slicers,
                 and KPI cards.
+              </p>
+
+              <p class="project-result">
+                <strong>
+                  Outcome:
+                </strong>
+
+                Converted transactional sales data into an interactive
+                dashboard for monitoring profitability and business trends.
               </p>
 
               <div class="technology-tags">
@@ -431,7 +639,7 @@
                   href="project-superstore-dashboard.html"
                   class="button button-primary"
                 >
-                  View Case Study
+                  View Project Details
                 </a>
 
                 <a
@@ -446,6 +654,7 @@
               </div>
 
             </div>
+
           </article>
 
         </div>
@@ -457,15 +666,22 @@
       <div class="container call-to-action-content">
 
         <div>
-          <p class="section-label">Technical Profile</p>
+
+          <p class="section-label">
+            Technical Profile
+          </p>
 
           <h2>
             Explore the tools, methods, and analytical capabilities
             behind these projects.
           </h2>
+
         </div>
 
-        <a href="skills.html" class="button button-light">
+        <a
+          href="skills.html"
+          class="button button-light"
+        >
           View Skills
         </a>
 
@@ -477,7 +693,9 @@
   <footer class="site-footer">
     <div class="container footer-content">
 
-      <p>© 2026 Craig Thompson Otieno</p>
+      <p>
+        © 2026 Craig Thompson Otieno
+      </p>
 
       <div class="footer-links">
 
@@ -489,8 +707,21 @@
           GitHub
         </a>
 
-        <a href="about.html">About</a>
-        <a href="contact.html">Contact</a>
+        <a
+          href="https://www.linkedin.com/in/craigthompsonotieno/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          LinkedIn
+        </a>
+
+        <a href="about.html">
+          About
+        </a>
+
+        <a href="contact.html">
+          Contact
+        </a>
 
       </div>
 

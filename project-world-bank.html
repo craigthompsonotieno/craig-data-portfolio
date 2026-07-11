@@ -10,12 +10,58 @@
 
   <meta
     name="description"
-    content="Case study of Craig Thompson Otieno's World Bank Human Capital Machine Learning project using Stata, World Development Indicators, clustering, predictive modelling, and model evaluation."
+    content="Detailed project analysis of Craig Thompson Otieno's World Bank Human Capital Machine Learning project using Stata, World Development Indicators, clustering, predictive modelling, and model evaluation."
+  >
+
+  <meta
+    property="og:title"
+    content="World Bank Human Capital Machine Learning | Craig Thompson Otieno"
+  >
+
+  <meta
+    property="og:description"
+    content="Explore a reproducible Stata workflow using World Development Indicators, country clustering, predictive modelling, train-test evaluation, RMSE, MAE, and human-capital analysis."
+  >
+
+  <meta
+    property="og:type"
+    content="website"
+  >
+
+  <meta
+    property="og:url"
+    content="https://craig-data-portfolio.vercel.app/project-world-bank.html"
+  >
+
+  <meta
+    property="og:site_name"
+    content="Craig Thompson Otieno Data Science Portfolio"
+  >
+
+  <meta
+    property="og:image"
+    content="https://craig-data-portfolio.vercel.app/images/projects/world-bank-model-performance.png"
+  >
+
+  <meta
+    name="twitter:card"
+    content="summary_large_image"
+  >
+
+  <meta
+    name="theme-color"
+    content="#0f766e"
   >
 
   <title>
     World Bank Human Capital Machine Learning | Craig Thompson Otieno
   </title>
+
+  <link
+    rel="icon"
+    type="image/png"
+    href="images/logo/ct-logo.png"
+  >
 
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/responsive.css">
@@ -23,11 +69,29 @@
 
 <body>
 
+  <a href="#main-content" class="skip-link">
+    Skip to main content
+  </a>
+
   <header class="site-header">
     <nav class="navbar">
 
-      <a href="index.html" class="logo">
-        Craig Thompson Otieno
+      <a
+        href="index.html"
+        class="logo site-brand"
+        aria-label="Craig Thompson Otieno homepage"
+      >
+        <img
+          src="images/logo/ct-logo.png"
+          alt=""
+          class="site-logo"
+          width="42"
+          height="42"
+        >
+
+        <span>
+          Craig Thompson Otieno
+        </span>
       </a>
 
       <button
@@ -40,37 +104,78 @@
       </button>
 
       <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="projects.html" class="active">Projects</a></li>
-        <li><a href="skills.html">Skills</a></li>
-        <li><a href="resume.html">Resume</a></li>
-        <li><a href="contact.html">Contact</a></li>
+
+        <li>
+          <a href="index.html">
+            Home
+          </a>
+        </li>
+
+        <li>
+          <a href="about.html">
+            About
+          </a>
+        </li>
+
+        <li>
+          <a
+            href="projects.html"
+            class="active"
+            aria-current="page"
+          >
+            Projects
+          </a>
+        </li>
+
+        <li>
+          <a href="skills.html">
+            Skills
+          </a>
+        </li>
+
+        <li>
+          <a href="resume.html">
+            Resume
+          </a>
+        </li>
+
+        <li>
+          <a href="contact.html">
+            Contact
+          </a>
+        </li>
+
       </ul>
 
     </nav>
   </header>
 
-  <main>
+  <main id="main-content">
 
     <section class="project-detail-hero">
       <div class="container">
 
-        <a href="projects.html" class="project-back-link">
+        <a
+          href="projects.html"
+          class="project-back-link"
+        >
           ← Back to all projects
         </a>
 
         <div class="project-detail-hero-grid">
 
           <div>
+
             <p class="section-label">
               Machine Learning · Development Data · Stata
             </p>
 
-            <h1>World Bank Human Capital Machine Learning</h1>
+            <h1>
+              World Bank Human Capital Machine Learning
+            </h1>
 
             <p class="project-detail-introduction">
-              A reproducible machine-learning and statistical modelling
+              A reproducible machine-learning and statistical-modelling
               workflow using World Development Indicators to explore,
               cluster, predict, and evaluate human-capital outcomes
               across countries.
@@ -106,14 +211,19 @@
               </a>
 
             </div>
+
           </div>
 
           <div class="project-detail-visual">
+
             <img
               src="images/projects/world-bank-model-performance.png"
-              alt="Model performance comparison for the World Bank human capital machine learning project"
+              alt="Model performance comparison for the World Bank human capital machine-learning project"
               class="project-hero-image"
+              width="1200"
+              height="675"
             >
+
           </div>
 
         </div>
@@ -125,23 +235,43 @@
       <div class="container project-summary-grid">
 
         <div>
-          <span class="summary-label">Data Source</span>
-          <strong>World Development Indicators</strong>
+          <span class="summary-label">
+            Data Source
+          </span>
+
+          <strong>
+            World Development Indicators
+          </strong>
         </div>
 
         <div>
-          <span class="summary-label">Target Outcome</span>
-          <strong>Survival to Age 65</strong>
+          <span class="summary-label">
+            Target Outcome
+          </span>
+
+          <strong>
+            Survival to Age 65
+          </strong>
         </div>
 
         <div>
-          <span class="summary-label">Primary Tool</span>
-          <strong>Stata</strong>
+          <span class="summary-label">
+            Primary Tool
+          </span>
+
+          <strong>
+            Stata
+          </strong>
         </div>
 
         <div>
-          <span class="summary-label">Focus</span>
-          <strong>Prediction and Country Segmentation</strong>
+          <span class="summary-label">
+            Focus
+          </span>
+
+          <strong>
+            Prediction and Country Segmentation
+          </strong>
         </div>
 
       </div>
@@ -153,9 +283,14 @@
         <div class="project-case-study-main">
 
           <section class="project-case-section">
-            <p class="section-label">Overview</p>
 
-            <h2>Project background</h2>
+            <p class="section-label">
+              Project Overview
+            </p>
+
+            <h2>
+              Project background
+            </h2>
 
             <p>
               Human-capital outcomes are shaped by multiple social,
@@ -174,12 +309,18 @@
               predictive modelling, train-test evaluation,
               and reproducible output generation in Stata.
             </p>
+
           </section>
 
           <section class="project-case-section">
-            <p class="section-label">The Problem</p>
 
-            <h2>Understanding and predicting human-capital outcomes</h2>
+            <p class="section-label">
+              The Challenge
+            </p>
+
+            <h2>
+              Understanding and predicting human-capital outcomes
+            </h2>
 
             <p>
               Cross-country development data is often high-dimensional,
@@ -191,6 +332,7 @@
             </p>
 
             <ul class="project-detail-list">
+
               <li>
                 Which country groups show similar human-capital profiles?
               </li>
@@ -203,13 +345,20 @@
               <li>
                 Which modelling specification performs best on unseen data?
               </li>
+
             </ul>
+
           </section>
 
           <section class="project-case-section">
-            <p class="section-label">Data Preparation</p>
 
-            <h2>Building a country-year analytical dataset</h2>
+            <p class="section-label">
+              Data Preparation
+            </p>
+
+            <h2>
+              Building a country-year analytical dataset
+            </h2>
 
             <p>
               The workflow prepared World Bank country-year indicators
@@ -217,6 +366,7 @@
             </p>
 
             <ul class="project-detail-list">
+
               <li>
                 Imported and standardized World Development Indicator data.
               </li>
@@ -240,114 +390,155 @@
               <li>
                 Prepared model-ready predictors and outcome variables.
               </li>
+
             </ul>
+
           </section>
 
           <section class="project-case-section">
-            <p class="section-label">Workflow</p>
 
-            <h2>End-to-end modelling process</h2>
+            <p class="section-label">
+              Analytical Workflow
+            </p>
+
+            <h2>
+              End-to-end modelling process
+            </h2>
 
             <div class="workflow-list">
 
               <article class="workflow-step">
+
                 <span>01</span>
 
                 <div>
-                  <h3>Data cleaning</h3>
+                  <h3>
+                    Data cleaning
+                  </h3>
 
                   <p>
                     Standardized country names, years, indicators,
                     and variable formats.
                   </p>
                 </div>
+
               </article>
 
               <article class="workflow-step">
+
                 <span>02</span>
 
                 <div>
-                  <h3>Exploratory analysis</h3>
+                  <h3>
+                    Exploratory analysis
+                  </h3>
 
                   <p>
                     Examined distributions, trends, correlations,
                     missingness, and outliers.
                   </p>
                 </div>
+
               </article>
 
               <article class="workflow-step">
+
                 <span>03</span>
 
                 <div>
-                  <h3>K-means clustering</h3>
+                  <h3>
+                    K-means clustering
+                  </h3>
 
                   <p>
                     Segmented countries into groups with similar
                     development and human-capital characteristics.
                   </p>
                 </div>
+
               </article>
 
               <article class="workflow-step">
+
                 <span>04</span>
 
                 <div>
-                  <h3>Train-test split</h3>
+                  <h3>
+                    Train-test split
+                  </h3>
 
                   <p>
                     Divided the analytical sample into training
                     and testing subsets using a 70/30 split.
                   </p>
                 </div>
+
               </article>
 
               <article class="workflow-step">
+
                 <span>05</span>
 
                 <div>
-                  <h3>Model estimation</h3>
+                  <h3>
+                    Model estimation
+                  </h3>
 
                   <p>
                     Estimated three predictive specifications
                     with different sets of predictors.
                   </p>
                 </div>
+
               </article>
 
               <article class="workflow-step">
+
                 <span>06</span>
 
                 <div>
-                  <h3>Model evaluation</h3>
+                  <h3>
+                    Model evaluation
+                  </h3>
 
                   <p>
                     Compared predictive performance using RMSE
                     and MAE on unseen test data.
                   </p>
                 </div>
+
               </article>
 
               <article class="workflow-step">
+
                 <span>07</span>
 
                 <div>
-                  <h3>Result export</h3>
+                  <h3>
+                    Result export
+                  </h3>
 
                   <p>
                     Exported model parameters, predictions,
                     performance metrics, graphs, and gap analyses.
                   </p>
                 </div>
+
               </article>
 
             </div>
+
           </section>
 
           <section class="project-case-section">
-            <p class="section-label">Clustering</p>
 
-            <h2>Country segmentation using k-means</h2>
+            <p class="section-label">
+              Country Clustering
+            </p>
+
+            <h2>
+              Country segmentation using k-means
+            </h2>
 
             <p>
               K-means clustering was used to identify groups of countries
@@ -363,36 +554,66 @@
             <div class="metric-grid">
 
               <article class="metric-card">
-                <span>Method</span>
-                <p>K-means clustering.</p>
+
+                <span>
+                  Method
+                </span>
+
+                <p>
+                  K-means clustering.
+                </p>
+
               </article>
 
               <article class="metric-card">
-                <span>Cluster count</span>
-                <p>Three country groups.</p>
+
+                <span>
+                  Cluster count
+                </span>
+
+                <p>
+                  Three country groups.
+                </p>
+
               </article>
 
               <article class="metric-card">
-                <span>Inputs</span>
+
+                <span>
+                  Inputs
+                </span>
+
                 <p>
                   Survival to age 65 and development-related indicators.
                 </p>
+
               </article>
 
               <article class="metric-card">
-                <span>Purpose</span>
+
+                <span>
+                  Purpose
+                </span>
+
                 <p>
                   Country segmentation and comparative development analysis.
                 </p>
+
               </article>
 
             </div>
+
           </section>
 
           <section class="project-case-section">
-            <p class="section-label">Prediction</p>
 
-            <h2>Comparing three modelling specifications</h2>
+            <p class="section-label">
+              Predictive Modelling
+            </p>
+
+            <h2>
+              Comparing three modelling specifications
+            </h2>
 
             <p>
               The project estimated multiple models rather than relying
@@ -401,11 +622,12 @@
 
             <p>
               Each model used a different combination of predictors,
-              allowing performance to be compared in a transparent
-              and reproducible way.
+              allowing performance to be compared transparently
+              and reproducibly.
             </p>
 
             <ul class="project-detail-list">
+
               <li>
                 Baseline model using a smaller set of predictors.
               </li>
@@ -425,13 +647,20 @@
               <li>
                 Prediction gaps calculated for country-level interpretation.
               </li>
+
             </ul>
+
           </section>
 
           <section class="project-case-section">
-            <p class="section-label">Evaluation</p>
 
-            <h2>Testing performance on unseen data</h2>
+            <p class="section-label">
+              Model Evaluation
+            </p>
+
+            <h2>
+              Testing performance on unseen data
+            </h2>
 
             <p>
               The models were evaluated on the test sample using
@@ -441,48 +670,74 @@
             <div class="metric-grid">
 
               <article class="metric-card">
-                <span>RMSE</span>
+
+                <span>
+                  RMSE
+                </span>
+
                 <p>
-                  Measures the average prediction error while giving
+                  Measures average prediction error while assigning
                   greater weight to larger errors.
                 </p>
+
               </article>
 
               <article class="metric-card">
-                <span>MAE</span>
+
+                <span>
+                  MAE
+                </span>
+
                 <p>
                   Measures the average absolute difference between
                   predicted and observed values.
                 </p>
+
               </article>
 
               <article class="metric-card">
-                <span>Actual vs predicted</span>
+
+                <span>
+                  Actual vs predicted
+                </span>
+
                 <p>
                   Visual comparison of observed outcomes and model estimates.
                 </p>
+
               </article>
 
               <article class="metric-card">
-                <span>Prediction gaps</span>
+
+                <span>
+                  Prediction gaps
+                </span>
+
                 <p>
                   Country-level review of overprediction and underprediction.
                 </p>
+
               </article>
 
             </div>
+
           </section>
 
           <section
             class="project-case-section"
             id="model-gallery"
           >
-            <p class="section-label">Model Gallery</p>
 
-            <h2>Selected analytical outputs</h2>
+            <p class="section-label">
+              Model Gallery
+            </p>
+
+            <h2>
+              Selected analytical outputs
+            </h2>
 
             <p>
-              The project produced reproducible graphs that summarize
+              The project produced reproducible graphs summarizing
               trends, country clusters, predictive performance,
               and model fit.
             </p>
@@ -490,64 +745,91 @@
             <div class="dashboard-gallery">
 
               <figure class="dashboard-gallery-item">
+
                 <img
                   src="images/projects/world-bank-model-performance.png"
-                  alt="Comparison of model performance in the World Bank human capital project"
+                  alt="Comparison of model performance in the World Bank human-capital project"
+                  loading="lazy"
+                  width="1200"
+                  height="675"
                 >
 
                 <figcaption>
                   Comparison of predictive performance across models
                 </figcaption>
+
               </figure>
 
               <figure class="dashboard-gallery-item">
+
                 <img
                   src="images/projects/world-bank-actual-vs-predicted.png"
                   alt="Actual versus predicted survival outcomes"
+                  loading="lazy"
+                  width="1200"
+                  height="675"
                 >
 
                 <figcaption>
                   Actual versus predicted values from the full model
                 </figcaption>
+
               </figure>
 
               <figure class="dashboard-gallery-item">
+
                 <img
                   src="images/projects/world-bank-clusters.png"
-                  alt="K-means country clusters for human capital indicators"
+                  alt="K-means country clusters for human-capital indicators"
+                  loading="lazy"
+                  width="1200"
+                  height="675"
                 >
 
                 <figcaption>
                   Country segmentation using three k-means clusters
                 </figcaption>
+
               </figure>
 
               <figure class="dashboard-gallery-item">
+
                 <img
                   src="images/projects/world-bank-survival-trend.png"
                   alt="Global trend in survival to age 65"
+                  loading="lazy"
+                  width="1200"
+                  height="675"
                 >
 
                 <figcaption>
                   Global trend in survival to age 65 over time
                 </figcaption>
+
               </figure>
 
             </div>
+
           </section>
 
           <section class="project-case-section">
-            <p class="section-label">Analytical Value</p>
 
-            <h2>What the project demonstrates</h2>
+            <p class="section-label">
+              Project Value
+            </p>
+
+            <h2>
+              What the project demonstrates
+            </h2>
 
             <ul class="project-detail-list">
+
               <li>
                 Reproducible machine-learning workflows in Stata.
               </li>
 
               <li>
-                Country-year panel data preparation.
+                Country-year panel-data preparation.
               </li>
 
               <li>
@@ -569,15 +851,23 @@
               <li>
                 Development-focused communication of statistical results.
               </li>
+
             </ul>
+
           </section>
 
           <section class="project-case-section">
-            <p class="section-label">Challenges</p>
 
-            <h2>Key technical challenges</h2>
+            <p class="section-label">
+              Technical Challenges
+            </p>
+
+            <h2>
+              Key technical challenges
+            </h2>
 
             <ul class="project-detail-list">
+
               <li>
                 Managing uneven indicator availability across countries.
               </li>
@@ -601,15 +891,23 @@
               <li>
                 Interpreting prediction gaps across diverse countries.
               </li>
+
             </ul>
+
           </section>
 
           <section class="project-case-section">
-            <p class="section-label">Limitations</p>
 
-            <h2>Important interpretation considerations</h2>
+            <p class="section-label">
+              Limitations
+            </p>
+
+            <h2>
+              Important interpretation considerations
+            </h2>
 
             <ul class="project-detail-list">
+
               <li>
                 World Bank indicators may contain missing values
                 and measurement differences across countries.
@@ -621,8 +919,7 @@
               </li>
 
               <li>
-                Country-level averages can hide inequality
-                within countries.
+                Country-level averages can hide inequality within countries.
               </li>
 
               <li>
@@ -634,7 +931,49 @@
                 Cluster results depend on the selected indicators
                 and number of clusters.
               </li>
+
             </ul>
+
+          </section>
+
+          <section class="project-case-section">
+
+            <p class="section-label">
+              Future Development
+            </p>
+
+            <h2>
+              Potential improvements
+            </h2>
+
+            <ul class="project-detail-list">
+
+              <li>
+                Compare additional regularized and nonlinear models.
+              </li>
+
+              <li>
+                Add cross-validation for more robust model selection.
+              </li>
+
+              <li>
+                Introduce automated feature-selection procedures.
+              </li>
+
+              <li>
+                Expand missing-data treatment and imputation checks.
+              </li>
+
+              <li>
+                Add regional and income-group performance comparisons.
+              </li>
+
+              <li>
+                Build an interactive dashboard for country exploration.
+              </li>
+
+            </ul>
+
           </section>
 
         </div>
@@ -642,7 +981,10 @@
         <aside class="project-case-study-sidebar">
 
           <section class="project-sidebar-card">
-            <p class="section-label">Technologies</p>
+
+            <p class="section-label">
+              Technologies
+            </p>
 
             <div class="skills-list compact-skills">
               <span>Stata</span>
@@ -654,10 +996,14 @@
               <span>MAE</span>
               <span>GitHub</span>
             </div>
+
           </section>
 
           <section class="project-sidebar-card">
-            <p class="section-label">Methods</p>
+
+            <p class="section-label">
+              Methods
+            </p>
 
             <ul class="profile-list">
               <li>Data cleaning</li>
@@ -669,10 +1015,14 @@
               <li>Model evaluation</li>
               <li>Prediction-gap analysis</li>
             </ul>
+
           </section>
 
           <section class="project-sidebar-card">
-            <p class="section-label">Skills Demonstrated</p>
+
+            <p class="section-label">
+              Skills Demonstrated
+            </p>
 
             <ul class="profile-list">
               <li>Machine learning in Stata</li>
@@ -683,6 +1033,7 @@
               <li>Reproducible workflows</li>
               <li>Statistical communication</li>
             </ul>
+
           </section>
 
           <section class="project-sidebar-card">
@@ -714,16 +1065,22 @@
       <div class="container project-navigation-content">
 
         <div>
-          <p class="section-label">Next Project</p>
 
-          <h2>SDG Dataset Matcher</h2>
+          <p class="section-label">
+            Next Project
+          </p>
+
+          <h2>
+            SDG Dataset Matcher
+          </h2>
+
         </div>
 
         <a
           href="project-sdg-matcher.html"
           class="button button-light"
         >
-          View Next Case Study →
+          View Next Project →
         </a>
 
       </div>
@@ -734,10 +1091,15 @@
   <footer class="site-footer">
     <div class="container footer-content">
 
-      <p>© 2026 Craig Thompson Otieno</p>
+      <p>
+        © 2026 Craig Thompson Otieno
+      </p>
 
       <div class="footer-links">
-        <a href="projects.html">All Projects</a>
+
+        <a href="projects.html">
+          All Projects
+        </a>
 
         <a
           href="https://github.com/craigthompsonotieno"
@@ -747,12 +1109,24 @@
           GitHub
         </a>
 
-        <a href="contact.html">Contact</a>
+        <a
+          href="https://www.linkedin.com/in/craigthompsonotieno/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          LinkedIn
+        </a>
+
+        <a href="contact.html">
+          Contact
+        </a>
+
       </div>
 
     </div>
   </footer>
 
   <script src="js/main.js"></script>
+
 </body>
 </html>
