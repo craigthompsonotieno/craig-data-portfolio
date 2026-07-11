@@ -10,13 +10,220 @@
 
   <meta
     name="description"
-    content="Contact Craig Thompson Otieno regarding data science, analytics, machine learning, public health, research, and business intelligence opportunities."
+    content="Contact Craig Thompson Otieno for data science, statistical analysis, machine learning, responsible AI, public health analytics, and business intelligence opportunities."
   >
 
   <title>Contact | Craig Thompson Otieno</title>
 
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/responsive.css">
+
+  <!-- Font Awesome icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+  >
+
+  <style>
+    .contact-page-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(320px, 0.85fr);
+      gap: 40px;
+      align-items: start;
+    }
+
+    .contact-introduction {
+      max-width: 760px;
+      margin-bottom: 32px;
+      color: var(--text-muted);
+      line-height: 1.8;
+    }
+
+    .contact-panel {
+      padding: 32px;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      background-color: var(--white);
+      box-shadow: var(--shadow);
+    }
+
+    .contact-panel h2 {
+      margin-bottom: 14px;
+    }
+
+    .contact-panel > p {
+      margin-bottom: 24px;
+      color: var(--text-muted);
+      line-height: 1.75;
+    }
+
+    .contact-social-buttons {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 24px;
+    }
+
+    .contact-social-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 52px;
+      padding: 13px 18px;
+      border-radius: 10px;
+      color: #ffffff;
+      font-weight: 700;
+      text-decoration: none;
+      transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        opacity 0.2s ease;
+    }
+
+    .contact-social-button i {
+      font-size: 1.3rem;
+    }
+
+    .contact-social-button:hover {
+      color: #ffffff;
+      transform: translateY(-3px);
+      box-shadow: 0 10px 24px rgba(15, 23, 42, 0.18);
+      opacity: 0.93;
+    }
+
+    .contact-social-button:focus-visible {
+      outline: 3px solid rgba(14, 165, 233, 0.45);
+      outline-offset: 3px;
+    }
+
+    .email-button {
+      background-color: #0f766e;
+    }
+
+    .github-button {
+      background-color: #24292f;
+    }
+
+    .linkedin-button {
+      background-color: #0a66c2;
+    }
+
+    .whatsapp-button {
+      background-color: #25d366;
+    }
+
+    .contact-details-list {
+      display: grid;
+      gap: 18px;
+      margin: 26px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .contact-details-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 16px;
+      border-radius: 12px;
+      background-color: var(--surface-alt);
+    }
+
+    .contact-details-list i {
+      width: 22px;
+      margin-top: 3px;
+      color: var(--primary);
+      font-size: 1.1rem;
+      text-align: center;
+    }
+
+    .contact-details-list strong {
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .contact-details-list a {
+      color: var(--text-muted);
+      text-decoration: none;
+      overflow-wrap: anywhere;
+    }
+
+    .contact-details-list a:hover {
+      color: var(--primary);
+    }
+
+    .availability-card {
+      padding: 28px;
+      border-radius: 18px;
+      background:
+        linear-gradient(
+          135deg,
+          rgba(14, 165, 233, 0.1),
+          rgba(15, 118, 110, 0.08)
+        );
+      border: 1px solid var(--border);
+    }
+
+    .availability-card h2 {
+      margin-bottom: 14px;
+    }
+
+    .availability-card p {
+      color: var(--text-muted);
+      line-height: 1.75;
+    }
+
+    .availability-list {
+      display: grid;
+      gap: 12px;
+      margin: 24px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .availability-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      line-height: 1.6;
+    }
+
+    .availability-list i {
+      margin-top: 5px;
+      color: var(--primary);
+    }
+
+    .contact-note {
+      margin-top: 24px;
+      padding: 18px;
+      border-left: 4px solid var(--primary);
+      border-radius: 8px;
+      background-color: var(--surface-alt);
+      color: var(--text-muted);
+      line-height: 1.7;
+    }
+
+    @media (max-width: 860px) {
+      .contact-page-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .contact-panel {
+        padding: 24px 18px;
+      }
+
+      .contact-social-buttons {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-social-button {
+        width: 100%;
+      }
+    }
+  </style>
 </head>
 
 <body>
@@ -38,12 +245,29 @@
       </button>
 
       <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="projects.html">Projects</a></li>
-        <li><a href="skills.html">Skills</a></li>
-        <li><a href="resume.html">Resume</a></li>
-        <li><a href="contact.html" class="active">Contact</a></li>
+        <li>
+          <a href="index.html">Home</a>
+        </li>
+
+        <li>
+          <a href="about.html">About</a>
+        </li>
+
+        <li>
+          <a href="projects.html">Projects</a>
+        </li>
+
+        <li>
+          <a href="skills.html">Skills</a>
+        </li>
+
+        <li>
+          <a href="resume.html">Resume</a>
+        </li>
+
+        <li>
+          <a href="contact.html" class="active">Contact</a>
+        </li>
       </ul>
 
     </nav>
@@ -57,72 +281,156 @@
         <p class="section-label">Contact</p>
 
         <h1>
-          Let’s discuss data science, analytics,
-          research, or machine-learning opportunities.
+          Let’s discuss data, analytics,
+          machine learning, and responsible AI.
         </h1>
 
         <p>
           I am open to professional opportunities, collaborations,
-          research projects, consulting assignments, and conversations
-          about data-driven work.
+          consulting assignments, research projects, and conversations
+          about practical data solutions.
         </p>
 
       </div>
     </section>
 
     <section class="section">
-      <div class="container contact-layout">
+      <div class="container">
 
-        <div class="contact-information">
+        <div class="contact-page-grid">
 
-          <article class="content-card">
+          <section class="contact-panel">
 
-            <p class="section-label">Get in Touch</p>
-
-            <h2>Professional enquiries</h2>
-
-            <p>
-              You can contact me regarding data science,
-              statistical analysis, machine learning,
-              responsible AI, public health analytics,
-              business intelligence, research, or remote opportunities.
+            <p class="section-label">
+              Professional Enquiries
             </p>
 
-            <div class="contact-methods">
+            <h2>Contact me directly</h2>
 
-              <div class="contact-method">
-                <span class="contact-icon" aria-hidden="true">✉</span>
+            <p>
+              Choose your preferred communication platform below.
+              WhatsApp is suitable for a quick introduction, while email
+              is recommended for detailed professional enquiries.
+            </p>
+
+            <div class="contact-social-buttons">
+
+              <a
+                href="mailto:craigthompsonotieno@gmail.com?subject=Portfolio%20Enquiry"
+                class="contact-social-button email-button"
+                aria-label="Send Craig an email"
+              >
+                <i
+                  class="fa-solid fa-envelope"
+                  aria-hidden="true"
+                ></i>
+
+                <span>Email</span>
+              </a>
+
+              <a
+                href="https://github.com/craigthompsonotieno"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-social-button github-button"
+                aria-label="View Craig's GitHub profile"
+              >
+                <i
+                  class="fa-brands fa-github"
+                  aria-hidden="true"
+                ></i>
+
+                <span>GitHub</span>
+              </a>
+
+              <a
+                href="https://www.linkedin.com/in/craigthompsonotieno/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-social-button linkedin-button"
+                aria-label="View Craig's LinkedIn profile"
+              >
+                <i
+                  class="fa-brands fa-linkedin-in"
+                  aria-hidden="true"
+                ></i>
+
+                <span>LinkedIn</span>
+              </a>
+
+              <a
+                href="https://wa.me/254769286072?text=Hello%20Craig,%20I%20found%20your%20data%20science%20portfolio%20and%20would%20like%20to%20connect."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-social-button whatsapp-button"
+                aria-label="Contact Craig through WhatsApp"
+              >
+                <i
+                  class="fa-brands fa-whatsapp"
+                  aria-hidden="true"
+                ></i>
+
+                <span>WhatsApp</span>
+              </a>
+
+            </div>
+
+            <ul class="contact-details-list">
+
+              <li>
+                <i
+                  class="fa-solid fa-envelope"
+                  aria-hidden="true"
+                ></i>
 
                 <div>
-                  <h3>Email</h3>
+                  <strong>Email</strong>
 
                   <a href="mailto:craigthompsonotieno@gmail.com">
                     craigthompsonotieno@gmail.com
                   </a>
                 </div>
-              </div>
+              </li>
 
-              <div class="contact-method">
-                <span class="contact-icon" aria-hidden="true">in</span>
+              <li>
+                <i
+                  class="fa-solid fa-location-dot"
+                  aria-hidden="true"
+                ></i>
 
                 <div>
-                  <h3>LinkedIn</h3>
+                  <strong>Location</strong>
+                  <span>Nairobi, Kenya</span>
+                </div>
+              </li>
+
+              <li>
+                <i
+                  class="fa-brands fa-linkedin-in"
+                  aria-hidden="true"
+                ></i>
+
+                <div>
+                  <strong>LinkedIn</strong>
 
                   <a
                     href="https://www.linkedin.com/in/craigthompsonotieno/"
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    View LinkedIn profile
+                    linkedin.com/in/craigthompsonotieno
                   </a>
                 </div>
-              </div>
+              </li>
 
-              <div class="contact-method">
-                <span class="contact-icon" aria-hidden="true">GH</span>
+              <li>
+                <i
+                  class="fa-brands fa-github"
+                  aria-hidden="true"
+                ></i>
 
                 <div>
-                  <h3>GitHub</h3>
+                  <strong>GitHub</strong>
 
                   <a
                     href="https://github.com/craigthompsonotieno"
@@ -132,121 +440,102 @@
                     github.com/craigthompsonotieno
                   </a>
                 </div>
-              </div>
+              </li>
 
-              <div class="contact-method">
-                <span class="contact-icon" aria-hidden="true">⌖</span>
-
-                <div>
-                  <h3>Location</h3>
-
-                  <p>Nairobi, Kenya</p>
-                </div>
-              </div>
-
-            </div>
-
-          </article>
-
-          <article class="content-card contact-card-spacing">
-
-            <p class="section-label">Areas of Interest</p>
-
-            <h2>Opportunities I am interested in</h2>
-
-            <ul class="profile-list">
-              <li>Data Scientist roles</li>
-              <li>Data Analyst and Business Intelligence roles</li>
-              <li>Statistical and research positions</li>
-              <li>Machine-learning and responsible AI projects</li>
-              <li>Public health and development analytics</li>
-              <li>Remote and international collaborations</li>
             </ul>
 
-          </article>
+          </section>
 
-        </div>
+          <aside class="availability-card">
 
-        <div>
-
-          <article class="content-card">
-
-            <p class="section-label">Send a Message</p>
-
-            <h2>Contact form</h2>
-
-            <p class="contact-form-intro">
-              Complete the form below. The form will be connected to a
-              message service during deployment.
+            <p class="section-label">
+              Opportunities
             </p>
 
-            <form
-              class="contact-form"
-              id="contact-form"
-            >
+            <h2>Areas where I can contribute</h2>
 
-              <div class="form-group">
-                <label for="name">Your name</label>
+            <p>
+              My background combines statistics, data science,
+              public-health analytics, machine learning, responsible AI,
+              automated data workflows, and business intelligence.
+            </p>
 
-                <input
-                  type="text"
-                  id="name"
-                  name="name"
-                  autocomplete="name"
-                  required
-                >
-              </div>
+            <ul class="availability-list">
 
-              <div class="form-group">
-                <label for="email">Your email</label>
+              <li>
+                <i
+                  class="fa-solid fa-circle-check"
+                  aria-hidden="true"
+                ></i>
 
-                <input
-                  type="email"
-                  id="email"
-                  name="email"
-                  autocomplete="email"
-                  required
-                >
-              </div>
+                <span>
+                  Data science and machine-learning opportunities
+                </span>
+              </li>
 
-              <div class="form-group">
-                <label for="subject">Subject</label>
+              <li>
+                <i
+                  class="fa-solid fa-circle-check"
+                  aria-hidden="true"
+                ></i>
 
-                <input
-                  type="text"
-                  id="subject"
-                  name="subject"
-                  required
-                >
-              </div>
+                <span>
+                  Statistical and complex-survey analysis
+                </span>
+              </li>
 
-              <div class="form-group">
-                <label for="message">Message</label>
+              <li>
+                <i
+                  class="fa-solid fa-circle-check"
+                  aria-hidden="true"
+                ></i>
 
-                <textarea
-                  id="message"
-                  name="message"
-                  rows="7"
-                  required
-                ></textarea>
-              </div>
+                <span>
+                  Public-health and development analytics
+                </span>
+              </li>
 
-              <button
-                type="submit"
-                class="button button-primary"
-              >
-                Send Message
-              </button>
+              <li>
+                <i
+                  class="fa-solid fa-circle-check"
+                  aria-hidden="true"
+                ></i>
 
-              <p
-                class="form-status"
-                id="form-status"
-                aria-live="polite"
-              ></p>
+                <span>
+                  Power BI dashboards and automated reporting
+                </span>
+              </li>
 
-            </form>
+              <li>
+                <i
+                  class="fa-solid fa-circle-check"
+                  aria-hidden="true"
+                ></i>
 
-          </article>
+                <span>
+                  Responsible AI and NLP applications
+                </span>
+              </li>
+
+              <li>
+                <i
+                  class="fa-solid fa-circle-check"
+                  aria-hidden="true"
+                ></i>
+
+                <span>
+                  Python, R, SQL, Stata, and Excel workflows
+                </span>
+              </li>
+
+            </ul>
+
+            <div class="contact-note">
+              When contacting me, briefly mention the opportunity,
+              project, expected contribution, and preferred timeline.
+            </div>
+
+          </aside>
 
         </div>
 
@@ -257,15 +546,17 @@
       <div class="container call-to-action-content">
 
         <div>
-          <p class="section-label">Review My Work</p>
+          <p class="section-label">Explore My Work</p>
 
           <h2>
-            Explore the projects that demonstrate
-            my technical and analytical capabilities.
+            Review my portfolio projects and technical case studies.
           </h2>
         </div>
 
-        <a href="projects.html" class="button button-light">
+        <a
+          href="projects.html"
+          class="button button-light"
+        >
           View Projects
         </a>
 
@@ -277,9 +568,12 @@
   <footer class="site-footer">
     <div class="container footer-content">
 
-      <p>© 2026 Craig Thompson Otieno</p>
+      <p>
+        © 2026 Craig Thompson Otieno
+      </p>
 
       <div class="footer-links">
+
         <a
           href="https://github.com/craigthompsonotieno"
           target="_blank"
@@ -288,13 +582,24 @@
           GitHub
         </a>
 
-        <a href="about.html">About</a>
-        <a href="projects.html">Projects</a>
+        <a
+          href="https://www.linkedin.com/in/craigthompsonotieno/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          LinkedIn
+        </a>
+
+        <a href="projects.html">
+          Projects
+        </a>
+
       </div>
 
     </div>
   </footer>
 
   <script src="js/main.js"></script>
+
 </body>
 </html>
