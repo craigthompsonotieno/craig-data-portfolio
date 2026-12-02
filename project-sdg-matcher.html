@@ -1,16 +1,13 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-
-  <meta
-    name="viewport"
-    content="width=device-width, initial-scale=1.0"
-  >
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <meta
     name="description"
-    content="Detailed project analysis of Craig Thompson Otieno's SDG Dataset Matcher using Python, fuzzy matching, SDMX metadata, confidence scoring, and automated dataset classification."
+    content="An automated Python pipeline developed to accelerate SDG dataset identification and retrieval using fuzzy matching, SDMX API integration and confidence scoring."
   >
 
   <meta
@@ -20,13 +17,10 @@
 
   <meta
     property="og:description"
-    content="Explore an automated Python pipeline that matches dataset descriptions to official Sustainable Development Goal indicators using fuzzy text matching, SDMX metadata, and confidence scoring."
+    content="Automating SDG dataset identification and retrieval through Python, fuzzy text matching and SDMX API integration."
   >
 
-  <meta
-    property="og:type"
-    content="website"
-  >
+  <meta property="og:type" content="website">
 
   <meta
     property="og:url"
@@ -43,26 +37,12 @@
     content="https://craig-data-portfolio.vercel.app/images/projects/sdg-confidence-distribution.png"
   >
 
-  <meta
-    name="twitter:card"
-    content="summary_large_image"
-  >
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0f766e">
 
-  <meta
-    name="theme-color"
-    content="#0f766e"
-  >
+  <title>SDG Dataset Matcher | Craig Thompson Otieno</title>
 
-  <title>
-    SDG Dataset Matcher | Craig Thompson Otieno
-  </title>
-
-  <link
-    rel="icon"
-    type="image/png"
-    href="images/logo/ct-logo.png"
-  >
-
+  <link rel="icon" type="image/png" href="images/logo/ct-logo.png">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/responsive.css">
 </head>
@@ -89,9 +69,7 @@
           height="42"
         >
 
-        <span>
-          Craig Thompson Otieno
-        </span>
+        <span>Craig Thompson Otieno</span>
       </a>
 
       <button
@@ -104,18 +82,8 @@
       </button>
 
       <ul class="nav-links">
-
-        <li>
-          <a href="index.html">
-            Home
-          </a>
-        </li>
-
-        <li>
-          <a href="about.html">
-            About
-          </a>
-        </li>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
 
         <li>
           <a
@@ -127,24 +95,9 @@
           </a>
         </li>
 
-        <li>
-          <a href="skills.html">
-            Skills
-          </a>
-        </li>
-
-        <li>
-          <a href="resume.html">
-            Resume
-          </a>
-        </li>
-
-        <li>
-          <a href="contact.html">
-            Contact
-          </a>
-        </li>
-
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="contact.html">Contact</a></li>
       </ul>
 
     </nav>
@@ -152,13 +105,12 @@
 
   <main id="main-content">
 
+    <!-- PROJECT HERO -->
+
     <section class="project-detail-hero">
       <div class="container">
 
-        <a
-          href="projects.html"
-          class="project-back-link"
-        >
+        <a href="projects.html" class="project-back-link">
           ← Back to all projects
         </a>
 
@@ -167,29 +119,31 @@
           <div>
 
             <p class="section-label">
-              NLP · Fuzzy Matching · Sustainable Development
+              Data Engineering · Automated Data Retrieval · Sustainable Development
             </p>
 
-            <h1>
-              SDG Dataset Matcher
-            </h1>
+            <h1>SDG Dataset Matcher</h1>
 
             <p class="project-detail-introduction">
-              An automated data-matching pipeline that links dataset
-              descriptions to official Sustainable Development Goal
-              indicators using text similarity, SDMX metadata,
-              confidence scoring, and structured quality review.
+              Identifying and retrieving Sustainable Development Goal
+              datasets from large data catalogues can be time-consuming,
+              particularly when dataset descriptions do not correspond
+              directly to official indicator identifiers. I developed
+              an automated Python pipeline that matches UN-DESA datasets
+              to official SDG series using fuzzy text matching and SDMX
+              API integration. The workflow reduced manual reconciliation
+              work and supported faster retrieval of SDG data for
+              downstream analysis.
             </p>
 
             <div class="technology-tags project-detail-tags">
               <span>Python</span>
               <span>Pandas</span>
-              <span>SequenceMatcher</span>
+              <span>API Integration</span>
               <span>SDMX</span>
               <span>Fuzzy Matching</span>
-              <span>Data Validation</span>
+              <span>Data Engineering</span>
               <span>Automation</span>
-              <span>Excel</span>
             </div>
 
             <div class="project-detail-actions">
@@ -207,7 +161,7 @@
                 href="#sdg-gallery"
                 class="button button-secondary"
               >
-                View Matching Results
+                View Results
               </a>
 
             </div>
@@ -218,7 +172,7 @@
 
             <img
               src="images/projects/sdg-confidence-distribution.png"
-              alt="Distribution of SDG dataset match scores and confidence categories"
+              alt="Distribution of SDG dataset similarity scores and confidence categories"
               class="project-hero-image"
               width="1200"
               height="675"
@@ -231,6 +185,9 @@
       </div>
     </section>
 
+
+    <!-- PROJECT SUMMARY -->
+
     <section class="project-summary-strip">
       <div class="container project-summary-grid">
 
@@ -238,398 +195,287 @@
           <span class="summary-label">
             Datasets Processed
           </span>
-
-          <strong>
-            498
-          </strong>
+          <strong>498</strong>
         </div>
 
         <div>
           <span class="summary-label">
-            Unique SDG Codes
+            Data Rows Retrieved
           </span>
-
-          <strong>
-            109
-          </strong>
+          <strong>217,000+</strong>
         </div>
 
         <div>
           <span class="summary-label">
-            Primary Method
+            Estimated Time Saved
           </span>
-
-          <strong>
-            Fuzzy Text Matching
-          </strong>
+          <strong>40 Hours</strong>
         </div>
 
         <div>
           <span class="summary-label">
-            Focus
+            Estimated Reduction in Manual Work
           </span>
-
-          <strong>
-            SDG Data Discovery
-          </strong>
+          <strong>90%</strong>
         </div>
 
       </div>
     </section>
+
+
+    <!-- PROJECT CASE STUDY -->
 
     <section class="section">
       <div class="container project-case-study-layout">
 
         <div class="project-case-study-main">
 
+
+          <!-- PROJECT OVERVIEW -->
+
           <section class="project-case-section">
 
-            <p class="section-label">
-              Project Overview
-            </p>
+            <p class="section-label">Project Overview</p>
 
-            <h2>
-              Project background
-            </h2>
+            <h2>Automating SDG dataset retrieval</h2>
 
             <p>
-              Large data catalogues often contain hundreds of datasets
-              with inconsistent titles, descriptions, and naming patterns.
-            </p>
-
-            <p>
-              Manually linking each dataset to the most relevant
-              Sustainable Development Goal indicator is slow,
-              repetitive, and difficult to reproduce.
+              The United Nations Department of Economic and Social
+              Affairs (UN-DESA) maintains a catalogue containing
+              498 SDG datasets. Differences in naming conventions
+              between the catalogue and official SDG series metadata
+              made it difficult to identify the corresponding series
+              identifiers required for data retrieval.
             </p>
 
             <p>
-              This project developed an automated workflow for matching
-              catalogue datasets to official SDG series using textual
-              similarity and confidence-based review categories.
+              Manually identifying these relationships involved
+              searching through indicator descriptions, comparing
+              dataset names and recording the relevant series codes.
+              This was repetitive and time-consuming, particularly
+              when working with hundreds of datasets.
+            </p>
+
+            <p>
+              I developed a Python-based workflow to automate this
+              process by retrieving official SDG metadata, standardising
+              dataset descriptions and identifying candidate series
+              matches through textual similarity. The resulting
+              mappings supported faster dataset retrieval while
+              retaining confidence scores to identify records
+              requiring further review.
             </p>
 
           </section>
 
-          <section class="project-case-section">
 
-            <p class="section-label">
-              The Challenge
-            </p>
-
-            <h2>
-              Reducing manual dataset-classification work
-            </h2>
-
-            <p>
-              Dataset names and official SDG indicator descriptions
-              do not always use exactly the same wording.
-            </p>
-
-            <p>
-              The workflow was designed to:
-            </p>
-
-            <ul class="project-detail-list">
-
-              <li>
-                Load and validate a large dataset catalogue.
-              </li>
-
-              <li>
-                Retrieve official SDG series metadata.
-              </li>
-
-              <li>
-                Compare dataset names with indicator descriptions.
-              </li>
-
-              <li>
-                Identify the strongest candidate match.
-              </li>
-
-              <li>
-                Assign a transparent confidence category.
-              </li>
-
-              <li>
-                Export results for review and downstream analysis.
-              </li>
-
-            </ul>
-
-          </section>
+          <!-- DATA SOURCES -->
 
           <section class="project-case-section">
 
-            <p class="section-label">
-              Data Sources
-            </p>
+            <p class="section-label">Data Sources</p>
 
-            <h2>
-              Catalogue data and official SDMX metadata
-            </h2>
+            <h2>UN-DESA catalogue and SDMX metadata</h2>
 
             <p>
-              The workflow combines a structured dataset catalogue
-              with official SDG series information retrieved from
-              an SDMX registry.
+              The workflow combines the UN-DESA dataset catalogue
+              with official SDG series metadata obtained through
+              the Statistical Data and Metadata Exchange (SDMX)
+              Registry API.
             </p>
 
             <div class="metric-grid">
 
               <article class="metric-card">
-
-                <span>
-                  Catalogue size
-                </span>
-
+                <span>UN-DESA Dataset Catalogue</span>
                 <p>
-                  498 datasets processed.
+                  An Excel catalogue containing 498 SDG datasets
+                  and their associated descriptions.
                 </p>
-
               </article>
 
               <article class="metric-card">
-
-                <span>
-                  Official metadata
-                </span>
-
+                <span>SDMX Registry API</span>
                 <p>
-                  SDG series identifiers, codes, and descriptions.
+                  Official SDG series identifiers, codes and
+                  descriptions retrieved programmatically.
                 </p>
-
               </article>
 
               <article class="metric-card">
-
-                <span>
-                  Unique SDG codes
-                </span>
-
+                <span>SDG Coverage</span>
                 <p>
-                  109 distinct SDG indicator codes represented.
+                  109 distinct SDG indicator codes represented
+                  in the matching results.
                 </p>
-
               </article>
 
               <article class="metric-card">
-
-                <span>
-                  Output format
-                </span>
-
+                <span>Output Files</span>
                 <p>
-                  Structured match results with scores and confidence labels.
+                  Structured dataset-to-series mappings,
+                  confidence scores and quality-control reports.
                 </p>
-
               </article>
 
             </div>
 
           </section>
 
+
+          <!-- METHODOLOGY -->
+
           <section class="project-case-section">
 
-            <p class="section-label">
-              Analytical Workflow
-            </p>
+            <p class="section-label">Methodology</p>
 
-            <h2>
-              Automated matching pipeline
-            </h2>
+            <h2>Automated dataset-matching workflow</h2>
+
+            <p>
+              Exact text matching was unsuitable because the same
+              SDG indicator could be described differently across
+              the two sources. I used Python's SequenceMatcher to
+              measure textual similarity and identify candidate
+              SDG series for each catalogue entry.
+            </p>
 
             <div class="workflow-list">
 
               <article class="workflow-step">
-
                 <span>01</span>
 
                 <div>
-
-                  <h3>
-                    Load catalogue data
-                  </h3>
-
+                  <h3>Import and prepare the dataset catalogue</h3>
                   <p>
-                    Imported the dataset catalogue from Excel
-                    and checked required fields and data types.
+                    Loaded the UN-DESA Excel catalogue using Pandas,
+                    checked the required fields and prepared dataset
+                    descriptions for matching.
                   </p>
-
                 </div>
-
               </article>
 
               <article class="workflow-step">
-
                 <span>02</span>
 
                 <div>
-
-                  <h3>
-                    Retrieve SDG metadata
-                  </h3>
-
+                  <h3>Retrieve official SDG metadata</h3>
                   <p>
-                    Queried the SDMX registry for official SDG
-                    series identifiers and descriptions.
+                    Queried the SDMX Registry API and extracted
+                    official series identifiers and descriptions
+                    from the XML response.
                   </p>
-
                 </div>
-
               </article>
 
               <article class="workflow-step">
-
                 <span>03</span>
 
                 <div>
-
-                  <h3>
-                    Clean and normalize text
-                  </h3>
-
+                  <h3>Standardise dataset descriptions</h3>
                   <p>
-                    Standardized dataset names and indicator descriptions
-                    before comparison.
+                    Normalised text across both sources to reduce
+                    inconsistencies in formatting and naming
+                    conventions before comparison.
                   </p>
-
                 </div>
-
               </article>
 
               <article class="workflow-step">
-
                 <span>04</span>
 
                 <div>
-
-                  <h3>
-                    Calculate similarity scores
-                  </h3>
-
+                  <h3>Calculate textual similarity</h3>
                   <p>
-                    Applied SequenceMatcher to compare each dataset
-                    with candidate SDG series descriptions.
+                    Applied SequenceMatcher to compare catalogue
+                    descriptions with official SDG series descriptions
+                    and calculate similarity scores.
                   </p>
-
                 </div>
-
               </article>
 
               <article class="workflow-step">
-
                 <span>05</span>
 
                 <div>
-
-                  <h3>
-                    Select the best match
-                  </h3>
-
+                  <h3>Identify candidate series matches</h3>
                   <p>
-                    Retained the highest-scoring SDG series
-                    for each catalogue dataset.
+                    Selected the highest-scoring series for each
+                    dataset and assigned a confidence category
+                    based on predefined thresholds.
                   </p>
-
                 </div>
-
               </article>
 
               <article class="workflow-step">
-
                 <span>06</span>
 
                 <div>
-
-                  <h3>
-                    Assign confidence levels
-                  </h3>
-
+                  <h3>Prepare mappings for data retrieval</h3>
                   <p>
-                    Classified matches as high, medium, or low confidence
-                    using predefined score thresholds.
+                    Exported dataset-to-series mappings, confidence
+                    categories and summary statistics to support
+                    dataset retrieval, manual review and downstream
+                    analysis.
                   </p>
-
                 </div>
-
-              </article>
-
-              <article class="workflow-step">
-
-                <span>07</span>
-
-                <div>
-
-                  <h3>
-                    Export review outputs
-                  </h3>
-
-                  <p>
-                    Generated matched datasets, quality summaries,
-                    review files, statistics, and visualizations.
-                  </p>
-
-                </div>
-
               </article>
 
             </div>
 
           </section>
 
+
+          <!-- CONFIDENCE SCORING -->
+
           <section class="project-case-section">
 
-            <p class="section-label">
-              Confidence Framework
-            </p>
+            <p class="section-label">Quality Assurance</p>
 
-            <h2>
-              Transparent quality categories
-            </h2>
+            <h2>Confidence scoring and validation</h2>
 
             <p>
-              Every match received a similarity score and confidence label.
-              This made it possible to separate stronger candidates from
-              records requiring manual validation.
+              Automated matching does not guarantee that every
+              proposed series is correct. To manage this uncertainty,
+              each candidate match received a similarity score and
+              was assigned to one of three confidence categories.
+              This allowed manual review to focus on uncertain matches
+              rather than repeating the entire identification process.
             </p>
 
             <div class="safety-category-grid">
 
               <article class="safety-category-card">
 
-                <h3>
-                  High confidence
-                </h3>
+                <h3>High confidence</h3>
 
                 <p>
-                  Scores above 0.70, representing the strongest candidate
-                  matches for downstream use.
+                  Scores above 0.70. Strong candidate matches
+                  that can be prioritised for downstream retrieval,
+                  subject to appropriate validation.
                 </p>
 
               </article>
 
               <article class="safety-category-card">
 
-                <h3>
-                  Medium confidence
-                </h3>
+                <h3>Medium confidence</h3>
 
                 <p>
-                  Scores from 0.50 to 0.70, suitable for targeted review.
+                  Scores above 0.50 and at or below 0.70.
+                  Candidate matches requiring targeted review
+                  before use.
                 </p>
 
               </article>
 
               <article class="safety-category-card">
 
-                <h3>
-                  Low confidence
-                </h3>
+                <h3>Low confidence</h3>
 
                 <p>
-                  Scores at or below 0.50, requiring manual validation.
+                  Scores at or below 0.50. Weak candidate
+                  matches requiring manual validation or an
+                  alternative matching approach.
                 </p>
 
               </article>
@@ -638,117 +484,133 @@
 
           </section>
 
+
+          <!-- PROJECT RESULTS -->
+
           <section class="project-case-section">
 
-            <p class="section-label">
-              Results
-            </p>
+            <p class="section-label">Results and Impact</p>
 
-            <h2>
-              Match-quality summary
-            </h2>
+            <h2>Reducing the time required for data retrieval</h2>
 
             <p>
-              The pipeline generated a candidate SDG match for all
-              498 datasets while clearly separating stronger and weaker
-              recommendations.
+              The automated pipeline processed all 498 catalogue
+              entries and generated candidate matches to official
+              SDG series. The project documentation reports
+              128 matched datasets and the retrieval of more than
+              217,000 data rows.
+            </p>
+
+            <p>
+              Automating the identification and reconciliation
+              process saved an estimated 40 hours of manual work,
+              representing an estimated 90% reduction in the time
+              required for manual reconciliation. The workflow also
+              produced reusable mappings, reducing the need to
+              repeat the same searches during subsequent data
+              extraction exercises.
             </p>
 
             <div class="metric-grid">
 
               <article class="metric-card">
-
-                <span>
-                  High confidence
-                </span>
-
-                <p>
-                  17 matches above 0.70.
-                </p>
-
+                <span>Datasets Matched</span>
+                <p>128 datasets reported in the project documentation.</p>
               </article>
 
               <article class="metric-card">
-
-                <span>
-                  Medium confidence
-                </span>
-
-                <p>
-                  56 matches from 0.50 to 0.70.
-                </p>
-
+                <span>Data Retrieved</span>
+                <p>More than 217,000 data rows.</p>
               </article>
 
               <article class="metric-card">
-
-                <span>
-                  Low confidence
-                </span>
-
-                <p>
-                  425 matches at or below 0.50.
-                </p>
-
+                <span>Estimated Time Saved</span>
+                <p>Approximately 40 hours of manual reconciliation.</p>
               </article>
 
               <article class="metric-card">
-
-                <span>
-                  Mean score
-                </span>
-
-                <p>
-                  0.422 across all matches.
-                </p>
-
-              </article>
-
-              <article class="metric-card">
-
-                <span>
-                  Median score
-                </span>
-
-                <p>
-                  0.409 across all matches.
-                </p>
-
-              </article>
-
-              <article class="metric-card">
-
-                <span>
-                  Maximum score
-                </span>
-
-                <p>
-                  0.895 for the strongest match.
-                </p>
-
+                <span>Estimated Efficiency Improvement</span>
+                <p>90% reduction in manual reconciliation work.</p>
               </article>
 
             </div>
 
           </section>
 
-          <section
-            class="project-case-section"
-            id="sdg-gallery"
-          >
 
-            <p class="section-label">
-              Results Gallery
-            </p>
+          <!-- MATCHING STATISTICS -->
 
-            <h2>
-              Selected matching outputs
-            </h2>
+          <section class="project-case-section">
+
+            <p class="section-label">Matching Performance</p>
+
+            <h2>Assessment of candidate matches</h2>
 
             <p>
-              The project produced confidence summaries, ranked matches,
-              sample outputs, and descriptive statistics to support
-              transparent review.
+              The initial matching results contained 17 high-confidence,
+              56 medium-confidence and 425 low-confidence candidate
+              matches. These results show that fuzzy matching provides
+              a useful starting point for identifying datasets, but
+              substantial manual validation is still necessary where
+              descriptions differ considerably.
+            </p>
+
+            <div class="metric-grid">
+
+              <article class="metric-card">
+                <span>High Confidence</span>
+                <p>17 candidate matches above 0.70.</p>
+              </article>
+
+              <article class="metric-card">
+                <span>Medium Confidence</span>
+                <p>56 candidate matches above 0.50 and at or below 0.70.</p>
+              </article>
+
+              <article class="metric-card">
+                <span>Low Confidence</span>
+                <p>425 candidate matches at or below 0.50.</p>
+              </article>
+
+              <article class="metric-card">
+                <span>Mean Similarity Score</span>
+                <p>0.422 across all candidate matches.</p>
+              </article>
+
+              <article class="metric-card">
+                <span>Median Similarity Score</span>
+                <p>0.409 across all candidate matches.</p>
+              </article>
+
+              <article class="metric-card">
+                <span>Maximum Similarity Score</span>
+                <p>0.895 for the strongest candidate match.</p>
+              </article>
+
+            </div>
+
+            <p>
+              These similarity scores measure textual agreement
+              between descriptions and should not be interpreted
+              as classification accuracy or the probability that
+              a match is correct.
+            </p>
+
+          </section>
+
+
+          <!-- RESULTS GALLERY -->
+
+          <section class="project-case-section" id="sdg-gallery">
+
+            <p class="section-label">Results Gallery</p>
+
+            <h2>Selected project outputs</h2>
+
+            <p>
+              The workflow generated visualisations, ranked candidate
+              matches and descriptive statistics to support quality
+              assessment and review before data retrieval.
             </p>
 
             <div class="dashboard-gallery">
@@ -757,14 +619,14 @@
 
                 <img
                   src="images/projects/sdg-confidence-distribution.png"
-                  alt="Distribution of fuzzy match scores and confidence categories"
+                  alt="Distribution of fuzzy matching scores and confidence categories"
                   loading="lazy"
                   width="1200"
                   height="675"
                 >
 
                 <figcaption>
-                  Distribution of similarity scores and match-quality categories
+                  Distribution of similarity scores and confidence categories.
                 </figcaption>
 
               </figure>
@@ -773,14 +635,15 @@
 
                 <img
                   src="images/projects/sdg-match-results.png"
-                  alt="Top SDG dataset matches and sample matched datasets"
+                  alt="Highest-scoring SDG dataset matches and sample mappings"
                   loading="lazy"
                   width="1200"
                   height="675"
                 >
 
                 <figcaption>
-                  Highest-scoring matches and sample classified datasets
+                  Highest-scoring candidate matches and sample
+                  dataset-to-series mappings.
                 </figcaption>
 
               </figure>
@@ -789,14 +652,15 @@
 
                 <img
                   src="images/projects/sdg-summary-statistics.png"
-                  alt="Summary statistics for the SDG Dataset Matcher"
+                  alt="Summary statistics for SDG dataset matching and indicator coverage"
                   loading="lazy"
                   width="1200"
                   height="675"
                 >
 
                 <figcaption>
-                  Summary statistics for score distribution and SDG coverage
+                  Summary statistics for matching performance
+                  and SDG indicator coverage.
                 </figcaption>
 
               </figure>
@@ -805,171 +669,81 @@
 
           </section>
 
+
+          <!-- LIMITATIONS -->
+
           <section class="project-case-section">
 
-            <p class="section-label">
-              Project Value
+            <p class="section-label">Limitations</p>
+
+            <h2>Technical and methodological considerations</h2>
+
+            <p>
+              The main limitation of the workflow is its reliance
+              on character-level textual similarity. Dataset
+              descriptions with different wording but similar
+              statistical meaning may receive low scores, while
+              descriptions with similar wording may refer to
+              different indicators.
             </p>
 
-            <h2>
-              What the project demonstrates
-            </h2>
-
-            <ul class="project-detail-list">
-
-              <li>
-                Automated text matching across large metadata catalogues.
-              </li>
-
-              <li>
-                Integration with official SDMX metadata sources.
-              </li>
-
-              <li>
-                Transparent confidence scoring and review rules.
-              </li>
-
-              <li>
-                Reproducible Python-based data processing.
-              </li>
-
-              <li>
-                Export of quality-control and audit-ready outputs.
-              </li>
-
-              <li>
-                Practical application of NLP-style text similarity.
-              </li>
-
-              <li>
-                Data discovery for sustainable-development analysis.
-              </li>
-
-            </ul>
+            <p>
+              Multiple catalogue entries may also correspond to
+              the same SDG series. These relationships require
+              careful interpretation to distinguish legitimate
+              mappings from incorrect matches. Consequently,
+              the pipeline supports rather than replaces domain
+              expertise and manual validation.
+            </p>
 
           </section>
 
+
+          <!-- FUTURE DEVELOPMENT -->
+
           <section class="project-case-section">
 
-            <p class="section-label">
-              Technical Challenges
-            </p>
+            <p class="section-label">Future Development</p>
 
-            <h2>
-              Key technical challenges
-            </h2>
+            <h2>Improving matching and retrieval</h2>
+
+            <p>
+              Further development would focus on improving the
+              identification of semantically similar indicators,
+              reducing the number of low-confidence matches and
+              extending automation across the data retrieval process.
+            </p>
 
             <ul class="project-detail-list">
 
               <li>
-                Dataset names and SDG descriptions used inconsistent wording.
+                Incorporate TF-IDF and sentence-transformer
+                embeddings to improve semantic matching.
               </li>
 
               <li>
-                Some catalogue labels were short or insufficiently descriptive.
+                Combine dataset titles, descriptions, keywords
+                and source metadata when identifying matches.
               </li>
 
               <li>
-                Multiple datasets mapped to the same SDG series.
+                Return multiple candidate series for uncertain
+                matches rather than a single recommendation.
               </li>
 
               <li>
-                Fuzzy matching captured textual similarity
-                but not full semantic meaning.
+                Develop a reviewer interface for accepting,
+                correcting and rejecting candidate matches.
               </li>
 
               <li>
-                Score thresholds required careful interpretation.
+                Automate periodic catalogue updates and
+                subsequent dataset retrieval.
               </li>
 
               <li>
-                Weak matches needed to remain visible for manual review.
-              </li>
-
-            </ul>
-
-          </section>
-
-          <section class="project-case-section">
-
-            <p class="section-label">
-              Limitations
-            </p>
-
-            <h2>
-              Important interpretation considerations
-            </h2>
-
-            <ul class="project-detail-list">
-
-              <li>
-                A generated match is a candidate recommendation,
-                not guaranteed validation.
-              </li>
-
-              <li>
-                Low-confidence matches require manual review.
-              </li>
-
-              <li>
-                SequenceMatcher relies mainly on character-level similarity.
-              </li>
-
-              <li>
-                Brief or generic dataset names can produce weak results.
-              </li>
-
-              <li>
-                Duplicate series mappings may be legitimate
-                or may require additional review.
-              </li>
-
-              <li>
-                Domain expertise remains important for final classification.
-              </li>
-
-            </ul>
-
-          </section>
-
-          <section class="project-case-section">
-
-            <p class="section-label">
-              Future Development
-            </p>
-
-            <h2>
-              Potential improvements
-            </h2>
-
-            <ul class="project-detail-list">
-
-              <li>
-                Add sentence-transformer embeddings for semantic matching.
-              </li>
-
-              <li>
-                Combine title, description, keywords, and source metadata.
-              </li>
-
-              <li>
-                Add top-three candidate recommendations for each dataset.
-              </li>
-
-              <li>
-                Build an interactive reviewer dashboard.
-              </li>
-
-              <li>
-                Store accepted and rejected matches for model improvement.
-              </li>
-
-              <li>
-                Add domain-specific keyword weighting.
-              </li>
-
-              <li>
-                Improve duplicate-mapping diagnostics.
+                Extend the workflow to additional United
+                Nations data catalogues.
               </li>
 
             </ul>
@@ -978,22 +752,26 @@
 
         </div>
 
+
+        <!-- PROJECT SIDEBAR -->
+
         <aside class="project-case-study-sidebar">
 
           <section class="project-sidebar-card">
 
-            <p class="section-label">
-              Technologies
-            </p>
+            <p class="section-label">Technologies</p>
 
             <div class="skills-list compact-skills">
               <span>Python</span>
               <span>Pandas</span>
+              <span>NumPy</span>
+              <span>Requests</span>
               <span>SequenceMatcher</span>
               <span>SDMX</span>
-              <span>Excel</span>
+              <span>XML</span>
               <span>Matplotlib</span>
-              <span>APIs</span>
+              <span>Seaborn</span>
+              <span>Excel</span>
               <span>GitHub</span>
             </div>
 
@@ -1001,42 +779,41 @@
 
           <section class="project-sidebar-card">
 
-            <p class="section-label">
-              Methods
-            </p>
+            <p class="section-label">Methods</p>
 
             <ul class="profile-list">
-              <li>Text normalization</li>
+              <li>Automated data retrieval</li>
+              <li>API integration</li>
+              <li>Metadata processing</li>
+              <li>Text normalisation</li>
               <li>Fuzzy matching</li>
               <li>Similarity scoring</li>
               <li>Confidence classification</li>
-              <li>Metadata integration</li>
-              <li>Quality review</li>
-              <li>Summary statistics</li>
-              <li>Automated exports</li>
+              <li>Data quality assessment</li>
             </ul>
 
           </section>
 
           <section class="project-sidebar-card">
 
-            <p class="section-label">
-              Skills Demonstrated
-            </p>
+            <p class="section-label">Skills Demonstrated</p>
 
             <ul class="profile-list">
+              <li>Data engineering</li>
               <li>Python automation</li>
-              <li>Text-based classification</li>
-              <li>API integration</li>
-              <li>Data validation</li>
-              <li>Metadata analysis</li>
-              <li>Quality assurance</li>
+              <li>API-based data extraction</li>
+              <li>Metadata integration</li>
+              <li>Data cleaning and validation</li>
+              <li>Text processing</li>
+              <li>Statistical reporting</li>
               <li>Technical documentation</li>
             </ul>
 
           </section>
 
           <section class="project-sidebar-card">
+
+            <p class="section-label">Project Resources</p>
 
             <a
               href="https://github.com/craigthompsonotieno/SDG-Dataset-Matcher"
@@ -1061,18 +838,18 @@
       </div>
     </section>
 
+
+    <!-- NEXT PROJECT -->
+
     <section class="project-navigation section">
+
       <div class="container project-navigation-content">
 
         <div>
 
-          <p class="section-label">
-            Next Project
-          </p>
+          <p class="section-label">Next Project</p>
 
-          <h2>
-            Maji Ndogo Water Access Analysis
-          </h2>
+          <h2>Maji Ndogo Water Access Analysis</h2>
 
         </div>
 
@@ -1084,22 +861,23 @@
         </a>
 
       </div>
+
     </section>
 
   </main>
 
+
+  <!-- FOOTER -->
+
   <footer class="site-footer">
+
     <div class="container footer-content">
 
-      <p>
-        © 2026 Craig Thompson Otieno
-      </p>
+      <p>© 2026 Craig Thompson Otieno</p>
 
       <div class="footer-links">
 
-        <a href="projects.html">
-          All Projects
-        </a>
+        <a href="projects.html">All Projects</a>
 
         <a
           href="https://github.com/craigthompsonotieno"
@@ -1117,13 +895,12 @@
           LinkedIn
         </a>
 
-        <a href="contact.html">
-          Contact
-        </a>
+        <a href="contact.html">Contact</a>
 
       </div>
 
     </div>
+
   </footer>
 
   <script src="js/main.js"></script>
