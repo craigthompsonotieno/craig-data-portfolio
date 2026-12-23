@@ -1,0 +1,447 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Kenya Malaria Epidemiology | Craig Thompson Otieno</title>
+
+  <meta name="description"
+        content="Independent malaria epidemiology research using complex survey analysis, spatiotemporal modelling, mathematical transmission models and an interactive R Shiny application.">
+
+  <meta property="og:title"
+        content="Kenya Malaria Intelligence and Transmission Modelling Platform">
+
+  <meta property="og:image"
+        content="https://craig-data-portfolio.vercel.app/images/projects/project-banner.svg">
+
+  <link rel="icon" type="image/png"
+        href="images/logo/ct-logo.png">
+
+  <link rel="stylesheet" href="css/concise.css">
+</head>
+
+<body id="top">
+
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav-shell" aria-label="Main navigation">
+
+      <a class="brand" href="index.html">
+        <img class="brand-mark"
+             src="images/logo/ct-logo.png"
+             width="48" height="48" alt="CT logo">
+
+        <span class="brand-name">
+          Craig Thompson <span>Otieno</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle"
+              aria-controls="primary-navigation"
+              aria-expanded="false"
+              aria-label="Open navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-list" id="primary-navigation">
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
+        <li><a href="index.html#skills">Skills</a></li>
+        <li><a href="index.html#experience">Experience</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <section class="listing-hero shell">
+
+      <a class="simple-link" href="projects.html">
+        ← Back to all projects
+      </a>
+
+      <div class="section-marker">
+        Independent Research · December 2026
+      </div>
+
+      <h1>Kenya Malaria Intelligence and Transmission Modelling Platform</h1>
+
+      <p>
+        An interactive epidemiological research platform examining
+        malaria surveillance, environmental risk factors, geographical
+        variation and hypothetical disease control interventions
+        across Kenya's 47 counties.
+      </p>
+
+      <div class="hero-actions">
+
+        <a class="btn btn-solid"
+           href="https://craigthompsonotieno.shinyapps.io/kenya-malaria-intelligence/"
+           target="_blank" rel="noopener noreferrer">
+          Launch Live Application ↗
+        </a>
+
+        <a class="btn btn-outline"
+           href="https://github.com/craigthompsonotieno/Kenya-Malaria-Epidemiology"
+           target="_blank" rel="noopener noreferrer">
+          View GitHub Repository ↗
+        </a>
+
+      </div>
+
+      <br>
+
+      <img src="images/projects/project-banner.svg"
+           alt="Kenya Malaria Research Platform project banner"
+           width="1200" height="360">
+
+      <br>
+
+      <div class="malaria-metrics">
+        <div><strong>47</strong><span>Counties</span></div>
+        <div><strong>6,110</strong><span>County-month records</span></div>
+        <div><strong>14</strong><span>R analytical scripts</span></div>
+        <div><strong>9</strong><span>Shiny modules</span></div>
+      </div>
+
+    </section>
+
+
+    <!-- RESEARCH OVERVIEW -->
+
+    <section class="section section-tint">
+      <div class="shell">
+
+        <div class="section-marker">01 / Research Overview</div>
+
+        <h2>Understanding malaria patterns in Kenya</h2>
+
+        <p>
+          Malaria transmission varies geographically and over time.
+          Environmental conditions, population characteristics and
+          intervention coverage may contribute to these differences.
+        </p>
+
+        <p>
+          This independent project combines surveillance and survey
+          data with statistical, spatial and mathematical models
+          to investigate these patterns and communicate findings
+          through an interactive research application.
+        </p>
+
+        <h3>Research questions</h3>
+
+        <ul>
+          <li>How does reported malaria incidence vary across counties and years?</li>
+          <li>Which environmental and demographic factors are associated with malaria outcomes?</li>
+          <li>How well do statistical and spatiotemporal models perform on temporally held-out observations?</li>
+          <li>How might changes in intervention coverage affect simulated disease transmission?</li>
+        </ul>
+
+      </div>
+    </section>
+
+
+    <!-- DATA SOURCES -->
+
+    <section class="section shell">
+
+      <div class="section-marker">02 / Data Sources</div>
+
+      <h2>Surveillance and population health data</h2>
+
+      <ul>
+        <li>Kenya monthly malaria surveillance data, March 2015 – December 2025.</li>
+        <li>Kenya Malaria Indicator Survey 2020.</li>
+        <li>Kenya Demographic and Health Survey 2022.</li>
+        <li>DHS geographic and geospatial covariate data.</li>
+        <li>Kenya administrative boundary data.</li>
+      </ul>
+
+      <p>
+        Restricted microdata, GPS records, processed research datasets
+        and fitted model objects are excluded from the public-facing
+        source repository.
+      </p>
+
+    </section>
+
+
+    <!-- METHODOLOGY -->
+
+    <section class="section section-tint">
+      <div class="shell">
+
+        <div class="section-marker">03 / Methodology</div>
+
+        <h2>Analytical workflow</h2>
+
+        <img src="images/projects/research-workflow.svg"
+             alt="Research workflow from data acquisition to Shiny deployment"
+             loading="lazy">
+
+        <div class="skills-groups">
+
+          <div>
+            <h3>Data management</h3>
+            <p>Data acquisition, cleaning, validation, integration and reproducible workflows.</p>
+          </div>
+
+          <div>
+            <h3>Survey statistics</h3>
+            <p>Complex survey design, weighted estimation, confidence intervals and logistic regression.</p>
+          </div>
+
+          <div>
+            <h3>Spatial epidemiology</h3>
+            <p>Spatial autocorrelation, Moran's I, local spatial analysis and geographical risk assessment.</p>
+          </div>
+
+          <div>
+            <h3>Statistical modelling</h3>
+            <p>Regression, generalised additive models, spatiotemporal modelling and model evaluation.</p>
+          </div>
+
+          <div>
+            <h3>Transmission modelling</h3>
+            <p>Ross–Macdonald models, human SIS and mosquito SEI dynamics, reproduction numbers and sensitivity analysis.</p>
+          </div>
+
+          <div>
+            <h3>Intervention analysis</h3>
+            <p>Hypothetical scenarios involving insecticide-treated nets, indoor residual spraying, treatment and larval source management.</p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- VISUAL RESEARCH GALLERY -->
+
+    <section class="section shell">
+
+      <div class="section-marker">04 / Research Visualisations</div>
+
+      <h2>Transmission and intervention modelling</h2>
+
+      <p>
+        The figures below present illustrative outputs from
+        mechanistic transmission simulations. They are not
+        empirically calibrated estimates of malaria incidence
+        or intervention effectiveness in Kenya.
+      </p>
+
+      <div class="research-gallery">
+
+        <figure>
+          <img src="images/projects/human-transmission.png"
+               alt="Simulated human malaria transmission dynamics"
+               loading="lazy">
+
+          <figcaption>
+            <strong>Transmission dynamics</strong><br>
+            Simulated susceptible and infectious population proportions.
+          </figcaption>
+        </figure>
+
+        <figure>
+          <img src="images/projects/parameter-sensitivity.png"
+               alt="Sensitivity of the reproduction number to model parameters"
+               loading="lazy">
+
+          <figcaption>
+            <strong>Parameter sensitivity</strong><br>
+            Sensitivity of the basic reproduction number to transmission parameters.
+          </figcaption>
+        </figure>
+
+        <figure>
+          <img src="images/projects/combined-interventions.png"
+               alt="Simulated combined malaria intervention scenarios"
+               loading="lazy">
+
+          <figcaption>
+            <strong>Intervention scenarios</strong><br>
+            Simulated disease dynamics under alternative control assumptions.
+          </figcaption>
+        </figure>
+
+        <figure>
+          <img src="images/projects/coverage-response.png"
+               alt="Modelled reproduction number across intervention coverage levels"
+               loading="lazy">
+
+          <figcaption>
+            <strong>Coverage and transmission thresholds</strong><br>
+            Modelled relationships between intervention coverage and transmission.
+          </figcaption>
+        </figure>
+
+      </div>
+
+    </section>
+
+
+    <!-- SHINY APPLICATION -->
+
+    <section class="section section-tint">
+      <div class="shell">
+
+        <div class="section-marker">05 / Interactive Application</div>
+
+        <h2>Nine integrated analytical modules</h2>
+
+        <div class="skills-groups">
+
+          <div>
+            <h3>Overview</h3>
+            <p>County-level surveillance trends, maps and interactive filters.</p>
+          </div>
+
+          <div>
+            <h3>Spatial</h3>
+            <p>Spatial relationships and exploratory clustering.</p>
+          </div>
+
+          <div>
+            <h3>Risk Factors</h3>
+            <p>Survey-weighted estimates and adjusted associations.</p>
+          </div>
+
+          <div>
+            <h3>Statistical</h3>
+            <p>Regression models, diagnostics and performance evaluation.</p>
+          </div>
+
+          <div>
+            <h3>Spatiotemporal</h3>
+            <p>Temporal validation, retrospective predictions and uncertainty.</p>
+          </div>
+
+          <div>
+            <h3>Transmission</h3>
+            <p>Mathematical disease transmission simulations.</p>
+          </div>
+
+          <div>
+            <h3>Interventions</h3>
+            <p>Hypothetical intervention coverage scenarios.</p>
+          </div>
+
+          <div>
+            <h3>Risk Gaps</h3>
+            <p>Environmental incidence benchmarks and conditional intervention coverage contrasts.</p>
+          </div>
+
+          <div>
+            <h3>Methodology</h3>
+            <p>Data provenance, analytical assumptions and limitations.</p>
+          </div>
+
+        </div>
+
+        <a class="btn btn-solid"
+           href="https://craigthompsonotieno.shinyapps.io/kenya-malaria-intelligence/"
+           target="_blank" rel="noopener noreferrer">
+          Explore the Application ↗
+        </a>
+
+      </div>
+    </section>
+
+
+    <!-- LIMITATIONS -->
+
+    <section class="section shell">
+
+      <div class="section-marker">06 / Research Limitations</div>
+
+      <h2>Interpretation and responsible use</h2>
+
+      <p>
+        The research uses secondary observational data and
+        is subject to limitations in data quality, measurement
+        consistency and surveillance coverage.
+      </p>
+
+      <p>
+        Statistical associations do not establish causal effects.
+        Retrospective predictions should not be interpreted as
+        operational forecasts. Mathematical transmission and
+        intervention simulations are illustrative and have not
+        been empirically calibrated for policy implementation.
+      </p>
+
+      <p>
+        The application is intended for research, methodological
+        exploration and educational use rather than clinical
+        decision-making.
+      </p>
+
+    </section>
+
+
+    <!-- SOURCE CODE -->
+
+    <section class="section section-tint contact-section">
+      <div class="shell">
+
+        <div class="section-marker">07 / Research Resources</div>
+
+        <h2>Explore the research</h2>
+
+        <p>
+          Analytical scripts, methodological documentation,
+          source references and application code are organised
+          within the project's GitHub repository.
+        </p>
+
+        <div class="hero-actions" style="justify-content: center;">
+
+          <a class="btn btn-solid"
+             href="https://github.com/craigthompsonotieno/Kenya-Malaria-Epidemiology"
+             target="_blank" rel="noopener noreferrer">
+            View Source Code ↗
+          </a>
+
+          <a class="btn btn-outline"
+             href="https://craigthompsonotieno.shinyapps.io/kenya-malaria-intelligence/"
+             target="_blank" rel="noopener noreferrer">
+            Launch Shiny Application ↗
+          </a>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-line">
+
+      <a href="index.html" class="footer-brand">
+        <img src="images/logo/ct-logo.png"
+             alt="" width="32" height="32">
+        Craig Thompson Otieno
+      </a>
+
+      <p>© 2026 Craig Thompson Omondi Otieno</p>
+
+      <a href="#top" class="back-top">Back to top ↑</a>
+
+    </div>
+  </footer>
+
+  <script src="js/concise.js" defer></script>
+
+</body>
+</html>
